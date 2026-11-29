@@ -129,6 +129,42 @@ div.main-menu span.icon svg {
   height: 100%;
 }
 
+/* Small screens: size the header and the homepage headline from the viewport
+   width, not from rem or em. Android's font size setting scales rem and em, and
+   its display size setting changes how many CSS pixels wide the screen is, so
+   fixed sizes stop fitting. vw follows the screen itself. Each clamp keeps the
+   current size as its maximum. */
+@media (max-width: 767px) {
+  /* The theme gives the wordmark truncate, min-w-0 and shrink, which squeezes
+     it to a sliver or an ellipsis when the row is tight. */
+  div.main-menu > a.text-base.font-medium.truncate {
+    font-size: clamp(8px, 3vw, 12px);
+    flex-shrink: 0;
+    overflow: visible;
+    text-overflow: clip;
+    white-space: nowrap;
+  }
+
+  /* Logo, whether the theme renders it as an inline SVG or an img */
+  div.main-menu span.logo svg,
+  div.main-menu img.logo {
+    height: clamp(22px, 7vw, 32px);
+    width: auto;
+  }
+
+  /* Theme toggle, search and menu icons */
+  div.main-menu span.icon svg {
+    width: clamp(20px, 6.8vw, 28px);
+    height: clamp(20px, 6.8vw, 28px);
+  }
+}
+
+@media (max-width: 639px) {
+  h1.landing-rise-1 {
+    font-size: clamp(28px, 9vw, 48px);
+  }
+}
+
 /* Buttons made with the button shortcode inside page content, such as the
    Resources page email button: align the icon with the text. */
 .article-content a.bg-primary-600,
