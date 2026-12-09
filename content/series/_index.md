@@ -1,6 +1,6 @@
 ---
 title: "Series"
-description: "Every ongoing collection of posts on this site, grouped by subject rather than publish date: CompTIA study series, a beginner Bash series, and more as they are written."
+description: "Every ongoing collection of posts on this site, grouped by subject rather than publish date: certification study series, and more as they are written."
 showTableOfContents: false
 showHero: true
 heroStyle: "big"
@@ -16,14 +16,12 @@ Available now is the [CompTIA Network+ series]({{< ref "series/comptia-network+"
 > [!NOTE]
 > This page will keep growing rather than staying a fixed list. Planned next, in no fixed order:
 >
-> - **Learning Bash**, a beginner series built from the basics up, learning as I go
+> - **LPI Linux Essentials**, covering the Linux and open source basics, including my first steps with Bash
 > - **CompTIA Security+**
-> - **CompTIA A+**, a refresher in two parts: hardware and networking, then operating systems, security and software
-> - **Introduction to Cloud Infrastructure (AZ-900)**, then the Azure administrator path
-> - **RHCSA**, along with Linux and homelab series as they build up
+> - **Microsoft Azure Fundamentals (AZ-900)** and **Security, Compliance and Identity Fundamentals (SC-900)**
+> - **Red Hat RHCSA, then RHCE**, practised on AlmaLinux and my own machines
+> - **Exploring IT Roles**, a look at what different jobs in tech actually involve, from help desk to cloud and security
 >
 > Plans change, so treat that as a direction rather than a promise. Each one will be added here when I actually get to it.
 
 If you are working through the same material yourself, I hope this makes it easier to find. Thanks for following along, and if you spot something I have got wrong, tell me. That is how this site gets better.
-
----
