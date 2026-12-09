@@ -2,7 +2,7 @@
 title: "Resources"
 date: 2026-05-26
 draft: false
-description: "Free tools, docs and learning resources for Linux, CompTIA study, IT support, cloud and scripting: what I use and what I am working through next."
+description: "Free tools, docs and learning resources for Linux, open source, certification study, IT support, cloud and scripting: what I use and what I am working through next."
 showDate: false
 showReadingTime: false
 showTableOfContents: false
@@ -15,12 +15,18 @@ imagePosition: "center"
 ---
 
 {{< lead >}}
-A curated list of free tools, documentation, and learning resources for Linux, IT support, cloud, and scripting. Some I use daily, some are reference material, and some are what I am working through next — all are worth knowing about.
+A curated list of free tools, documentation, and learning resources for Linux, open source, IT support, cloud, and scripting. Some I use daily, some are reference material, and some are what I am working through next — all are worth knowing about.
 {{< /lead >}}
 
 ---
 
 ## {{< icon "terminal" >}} Linux and Red Hat
+
+### Getting started
+
+- [Linux Foundation: Introduction to Linux (LFS101)](https://training.linuxfoundation.org/training/introduction-to-linux/) — a free course from the people behind the Linux kernel's home. A thorough first step.
+- [DistroSea](https://distrosea.com/) — try dozens of Linux distros in your browser without installing anything. Slow at times, but a great way to see what is out there.
+- [Flathub](https://flathub.org/) — the main store for Flatpak apps, which run on almost any distro.
 
 ### Documentation
 
@@ -30,11 +36,11 @@ A curated list of free tools, documentation, and learning resources for Linux, I
 - [Red Hat Developer Subscription](https://developers.redhat.com/products/rhel/download) — free RHEL subscription for individuals. The hands-on environment for RHCSA study.
 - [Arch Wiki](https://wiki.archlinux.org) — the best Linux reference on the internet regardless of which distribution you use. If it is not here, it is probably not documented anywhere.
 - [Podman Documentation](https://docs.podman.io) — rootless containers, daemonless architecture, and the right tool for Red Hat environments. Well documented and actively maintained.
-- [Docker Documentation](https://docs.docker.com) — the container tool most tutorials and job postings assume. Worth knowing alongside Podman.
+- [Docker Documentation](https://docs.docker.com) — the container tool most tutorials assume. Worth knowing alongside Podman.
 
 ### Raspberry Pi
 
-A family Raspberry Pi is on my shopping list, so this is where I will be starting.
+A Raspberry Pi is on my shopping list, for projects with the kids and as a small house PC, so this is where I will be starting.
 
 - [Raspberry Pi Documentation](https://www.raspberrypi.com/documentation/) — the official docs, from getting started and installing an operating system to remote access over SSH, plus a Linux section for beginners.
 - [Raspberry Pi Imager](https://www.raspberrypi.com/software/) — the official tool for putting an operating system onto an SD card.
@@ -72,8 +78,7 @@ A family Raspberry Pi is on my shopping list, so this is where I will be startin
 ### Documentation
 
 - [Windows Client Documentation](https://learn.microsoft.com/en-us/windows/resources/) — Microsoft's documentation for deploying, securing, and managing Windows. The reference for the everyday side of IT support.
-- [Microsoft Intune Documentation](https://learn.microsoft.com/en-us/intune/) — managing devices and apps from the cloud. The hands-on side of the MD-102 exam.
-- [MD-102 Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102) — Microsoft's official study guide for the Endpoint Administrator exam, with links to free learning paths.
+- [Microsoft Intune Documentation](https://learn.microsoft.com/en-us/intune/) — managing devices and apps from the cloud. How organisations look after fleets of Windows machines.
 - [PowerShell Documentation](https://learn.microsoft.com/en-us/powershell/) — the official docs, including the PowerShell 101 series for beginners. The Windows counterpart to Bash.
 
 ### Tools
@@ -87,11 +92,11 @@ A family Raspberry Pi is on my shopping list, so this is where I will be startin
 ### Documentation
 
 - [Microsoft Azure Documentation](https://learn.microsoft.com/en-us/azure/) — the official Azure docs. Well structured and the authoritative reference for everything Azure.
-- [Microsoft Learn](https://learn.microsoft.com) — free structured learning paths for AZ-900 and AZ-104. The best free resource for Azure certification preparation.
+- [Microsoft Learn](https://learn.microsoft.com) — free structured learning paths for AZ-900 and SC-900. The best free resource for Microsoft certification preparation.
 
 ### YouTube
 
-- [Adam Marczak — Azure for Everyone](https://www.youtube.com/@AdamMarczakYT) — Azure fundamentals and certification content, well regarded for AZ-900 and AZ-104 preparation.
+- [Adam Marczak — Azure for Everyone](https://www.youtube.com/@AdamMarczakYT) — Azure fundamentals and certification content, well regarded for AZ-900 preparation.
 
 ### Practice
 
@@ -150,10 +155,15 @@ A family Raspberry Pi is on my shopping list, so this is where I will be startin
 - **[Firefox](https://www.mozilla.org/firefox/)** — open source browser and my daily driver, hardened with uBlock Origin, Multi-Account Containers for session isolation, and telemetry disabled.
 - **[Signal](https://signal.org)** — end to end encrypted messaging, open source, and the standard for secure communication.
 
+### On my phone
+
+- **[F-Droid](https://f-droid.org/)** — an app store for Android that only lists free and open source apps.
+- **[KDE Connect](https://kdeconnect.kde.org/)** — links your phone and Linux computer over your home Wi-Fi, for sharing files, the clipboard and notifications.
+- **[Linux Command Library](https://f-droid.org/packages/com.inspiredandroid.linuxcommandbibliotheca/)** — a pocket reference for Linux commands that works offline. A fun way to learn commands away from the laptop.
+- **[Exodus](https://f-droid.org/packages/org.eu.exodus_privacy.exodusprivacy/)** — shows which trackers and permissions are built into the apps on your phone.
+
 ---
 
 This page reflects what I use and what I am working through right now. If something has genuinely helped you on a similar path, I'd like to know about it.
 
-{{< button href="mailto:contact@mail.fionnlinux.com" >}}
-Get in touch {{< icon "mail" >}}
-{{< /button >}}
+{{< cta url="mailto:contact@mail.fionnlinux.com" label="Email me" style="outline" >}}

@@ -87,6 +87,6 @@ Deep Linux administration and automation with Ansible, practised on AlmaLinux an
 
 ## Find Me
 
-- **GitHub:** [github.com/fionnlinux](https://github.com/fionnlinux)
-- **Codeberg:** [codeberg.org/fionnlinux](https://codeberg.org/fionnlinux)
-- **Email:** [contact@mail.fionnlinux.com](mailto:contact@mail.fionnlinux.com)
+Questions, corrections or just hello? I'd like to hear from you. The code behind this site and my projects lives on GitHub, mirrored on Codeberg.
+
+{{< cta url="https://github.com/fionnlinux" label="GitHub" >}} {{< cta url="https://codeberg.org/fionnlinux" label="Codeberg" style="outline" >}} {{< cta url="mailto:contact@mail.fionnlinux.com" label="Email me" style="outline" >}}
