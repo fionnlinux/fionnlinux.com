@@ -2,7 +2,7 @@
 title: "Projects"
 date: 2026-05-19
 draft: false
-description: "Real repos built alongside my studies — this site, dotfiles, Python and Bash scripting, homelab services, and the projects still to come."
+description: "The repos behind this site: the site itself, dotfiles, Python and Bash scripting, and homelab services."
 showDate: false
 showReadingTime: false
 showTableOfContents: true
@@ -15,7 +15,7 @@ imagePosition: "center"
 ---
 
 {{< lead >}}
-This page documents the projects I am actively building and learning from. Each one is a practical extension of my studies — real tools, real workflows, and real problems to solve. As my skills grow so will this page.
+This page collects the projects I am building and learning from. Each one started as something I wanted to understand by doing: real tools, real workflows and real problems to solve. It grows as I do.
 {{< /lead >}}
 
 ## fionnlinux.com
@@ -30,7 +30,7 @@ This site itself. Built with Hugo static site generator and the Blowfish theme, 
 
 ## dotfiles
 
-My personal dotfiles, version controlled and publicly mirrored on GitHub and Codeberg. The goal is a reproducible environment, so a fresh Fedora or AlmaLinux machine can be brought close to my setup from a single clone. Documents how I work, how my tools are configured, and evolves alongside my Linux studies.
+My personal dotfiles, version controlled and publicly mirrored on GitHub and Codeberg. The goal is a reproducible environment, so a fresh Fedora or AlmaLinux machine can be brought close to my setup from a single clone. Documents how I work, how my tools are configured, and evolves alongside my Linux learning.
 
 **Stack:** Vim, Bash, Git
 
@@ -40,7 +40,7 @@ My personal dotfiles, version controlled and publicly mirrored on GitHub and Cod
 
 ## python-projects
 
-A collection of Python projects written while learning to programme. Started small and building toward scripting, automation, and infrastructure tooling. First project written with my son.
+A collection of Python projects written while learning to programme. Started small and building towards scripting and automation. First project written with my son.
 
 **Stack:** Python 3
 
@@ -50,7 +50,7 @@ A collection of Python projects written while learning to programme. Started sma
 
 ## bash-toolkit
 
-A collection of Bash scripts for Linux administration and automation, built on Fedora Linux. Scripts are written to be readable, well-commented, and RHCSA-aligned. Actively growing alongside my Linux studies, and the scripts from the later parts of my planned Learning Bash series will land here.
+A collection of Bash scripts for Linux administration and automation, built on Fedora Linux. Scripts are written to be readable and well commented, and they follow the habits I am learning for Red Hat's RHCSA. It grows as I learn, and the Bash scripts from my Linux Essentials posts will land here.
 
 **Stack:** Bash, Linux, GNU coreutils
 
@@ -70,14 +70,8 @@ Self-hosted services running on my homelab, defined as rootless Podman Quadlets 
 
 {{< cta url="https://github.com/fionnlinux/homelab-services" label="GitHub" >}} {{< cta url="https://codeberg.org/fionnlinux/homelab-services" label="Codeberg" style="outline" >}}
 
----
+## Get in Touch
 
-## Coming Soon
+Spotted a bug, got an idea for one of these, or tried something similar yourself? I'd like to hear about it.
 
-### uptime-kuma
-
-A self-hosted monitoring dashboard on an AlmaLinux VM, run in Podman and managed by systemd. My first attempt, on Azure Container Apps, taught me why a monitoring tool needs a machine that stays on, so this is the second try.
-
-### ansible-homelab
-
-Configuration management for my homelab, starting with keeping my kids' two Zorin OS computers updated from my laptop with one command, and growing from there. It will be written up as a blog walkthrough.
+{{< cta url="mailto:contact@mail.fionnlinux.com" label="Email me" style="outline" >}}
