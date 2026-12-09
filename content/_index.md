@@ -1,8 +1,8 @@
 ---
-title: "Breaking into IT, and learning it in public."
-description: "Breaking into IT and learning it in public: CompTIA certifications, Linux, homelab projects and cloud, written up for anyone on the same path."
+title: "Learning tech in public, for the fun of it."
+description: "A personal tech blog: Linux, networking, security and open source, from homelab projects to the certifications I'm studying, written up for anyone curious."
 heroCaption: "One Kernel to Rule Them All"
-heroLead: "Working my way from manufacturing into IT, with cloud engineering as the long-term goal. Linux, networking and security, written up as I learn them, for anyone on the same path."
+heroLead: "Linux, networking, security and open source, from homelabs and VMs to the certs I'm studying. Written up as I learn them, for anyone curious."
 heroButtons:
   - label: "Start with Network+"
     url: "/series/comptia-network+/"
@@ -17,7 +17,7 @@ heroButtons:
 {{< stats >}}
 {{< stat value="31" label="Network+ posts" >}}Every objective, one post at a time.{{< /stat >}}
 {{< stat value="2" label="Certs earned" >}}CompTIA ITF+ and A+, with Network+ next.{{< /stat >}}
-{{< stat value="8" label="Years in industry" >}}Production, then warehouse. Now working towards IT.{{< /stat >}}
+{{< stat value="∞" label="Things left to learn" >}}Linux, security, cloud and open source, with plenty still to explore.{{< /stat >}}
 {{< /stats >}}
 
 {{< feature-grid >}}
@@ -31,7 +31,7 @@ The free tools and learning material I actually use, from Linux to cloud.
 Scripts, dotfiles and homelab work, mirrored on GitHub and Codeberg.
 {{< /feature >}}
 {{< feature icon="robot-face" title="About" url="/about/" label="About me" >}}
-The background, the cert roadmap, and where all of this is heading.
+Who I am, what I'm learning, and why I write it all up.
 {{< /feature >}}
 {{< /feature-grid >}}
 
