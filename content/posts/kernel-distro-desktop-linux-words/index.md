@@ -3,7 +3,7 @@ title: "Kernel, Distro, Desktop: The Linux Words I Used to Mix Up"
 date: 2026-12-09T00:00:00+01:00
 draft: false
 description: "Linux is a kernel, not a whole operating system. Here are the pieces that make up a Linux distro, explained the way I wish someone had explained them to me."
-tags: ["open-source", "personal"]
+tags: ["linux", "open-source", "personal"]
 series: []
 showTableOfContents: true
 showReadingTime: true
