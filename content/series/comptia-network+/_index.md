@@ -11,7 +11,7 @@ imagePosition: "center"
 The complete CompTIA Network+ series. I went through each objective from Domain 1 to Domain 5 and wrote a post about it, roughly in that order. Each one is grounded in something real wherever I could manage it, rather than just definitions off a list.
 {{< /lead >}}
 
-If you are studying the same certification, these are meant to be read in order below. A few other posts on the site cover related networking topics but sit outside this series — those are in the general [Latest]({{< ref "posts" >}}) list instead.
+If you are studying the same certification, these are meant to be read in order below. A few other posts on the site cover related networking topics but sit outside this series. You will find those in the general [Latest]({{< ref "posts" >}}) list instead.
 
 One honest note: I am still working towards passing the exam myself, so these are a learner's study notes, not an expert's guide. They work best alongside free material like Professor Messer's course, and I keep a list of what I use on the [Resources page](/resources/). If something here is wrong, tell me.
 
@@ -44,6 +44,4 @@ options: {
 }
 {{< /chart >}}
 
-Security+ is planned next and will get its own series, which you will find on the [Series page]({{< ref "series" >}}) once it starts. Until then, good luck with your studying. I will be sitting the exam again myself soon, so we are in this together.
-
----
+More series are on the way, starting with LPI Linux Essentials, and you will find each one on the [Series page]({{< ref "series" >}}) once it begins. Until then, good luck with your studying. I will be sitting the exam again myself soon, so we are in this together.
