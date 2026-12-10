@@ -17,20 +17,29 @@ showComments: false
 ## Who I Am
 
 {{< lead >}}
-I'm someone who loves finding out how tech actually works. Linux is the part I enjoy most, but I'm just as curious about networking, security, cloud and the Windows side of things, with a security-first mindset running through all of it.
+Hi, I'm Ciarán, the person behind fionnlinux. I'm not an expert, just someone who enjoys figuring out how tech works and writing it up as I go.
 {{< /lead >}}
 
-This site is where I write it all up: certs I'm studying, labs I've built, and anything else in tech that has caught my interest. Security thinking runs through everything here, not as a separate topic but as part of how I approach every system I touch.
+I enjoy all things computers, but Linux is my favourite. Once I learned what it was, I fully embraced open source, and I have not looked back. I came to it later than a lot of people, and I am still learning something new most weeks. Alongside it I am working through networking, security, a bit of cloud and the Windows side of things, mostly because I am curious how it all fits together.
 
-A four year electrical installation apprenticeship gave me a methodical approach to systems and fault finding. Eight years in manufacturing since, two in production and six in the warehouse, taught me how real operational environments work under pressure. That grounding shapes how I think about Linux and infrastructure: systems that have to work, not just work in a lab.
+I also think a lot about the software I use. Where I can, I pick tools that respect privacy and do not quietly hand my data to advertisers and data brokers, and open source makes that easier, because you can see what software is doing rather than taking it on trust. Someday I would love to go from just using open source to contributing back to it.
 
-British-American, based in Pennsylvania, home educating three kids, and usually tinkering with something on a Linux machine.
+Before any of this, I did a four year electrical installation apprenticeship, then spent eight years in manufacturing, two in production and six in the warehouse. Fault finding on the tools taught me to slow down, check one thing at a time and not assume. I try to bring the same habit to troubleshooting a computer, with mixed success.
+
+I come from an Irish family, grew up in England, and am now a naturalised American, raising my own family in Pennsylvania, where my wife and I home educate our three boys. When I get the chance, I write up whatever has caught my interest in the tech world, and I have come to really enjoy the blogging side of it. One day, when my boys start getting curious about computers, I hope this site is somewhere they can come to learn too.
 
 ## What This Site Is
 
 A learning journal. Certificates studied, homelabs built and tools configured all get written up here. The full [Network+ series]({{< ref "series/comptia-network+" >}}) is complete, and alongside the certs you will find posts on Linux, homelabs, virtual machines, open source and whatever I happen to be exploring, from atomic and immutable Linux to the apps on my phone.
 
 It is written for anyone curious about the same things, and for future me when I forget how I did something. If something I write up saves someone else an hour of head-scratching, that's reason enough to post it.
+
+## How to Find Your Way Around
+
+- **New to all this?** The [Latest posts]({{< ref "posts" >}}) list has everything, newest first.
+- **Want a structured path?** [Series]({{< ref "series" >}}) groups posts that follow on from each other, starting with the complete Network+ series.
+- **Looking for something specific?** Press `Ctrl + K`, or tap the search icon, to search every post.
+- **Want to learn more elsewhere?** The [Resources](/resources/) page has the free tools, docs and courses I actually use.
 
 ## What I'm Learning
 

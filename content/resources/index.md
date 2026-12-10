@@ -32,7 +32,7 @@ A curated list of free tools, documentation, and learning resources for Linux, o
 
 - [Fedora Documentation](https://docs.fedoraproject.org) — official Fedora docs, well maintained and thorough. My first stop for anything Fedora specific.
 - [AlmaLinux Wiki](https://wiki.almalinux.org) — the go-to reference for the RHEL-compatible ecosystem. Covers everything from installation to administration.
-- [Red Hat Documentation](https://docs.redhat.com) — official RHEL documentation, the authoritative source for anything that matters in the enterprise Linux world.
+- [Red Hat Documentation](https://docs.redhat.com) — official RHEL documentation, and the place to check how Red Hat says something should be done.
 - [Red Hat Developer Subscription](https://developers.redhat.com/products/rhel/download) — free RHEL subscription for individuals. The hands-on environment for RHCSA study.
 - [Arch Wiki](https://wiki.archlinux.org) — the best Linux reference on the internet regardless of which distribution you use. If it is not here, it is probably not documented anywhere.
 - [Podman Documentation](https://docs.podman.io) — rootless containers, daemonless architecture, and the right tool for Red Hat environments. Well documented and actively maintained.
@@ -146,7 +146,7 @@ A Raspberry Pi is on my shopping list, for projects with the kids and as a small
 ## {{< icon "home" >}} Tools I Use Daily
 
 - **[Tor Browser](https://www.torproject.org)** — privacy focused browser that routes traffic through the Tor network. Used alongside Firefox for situations requiring stronger anonymity.
-- **[Bitwarden](https://bitwarden.com)** — open source password manager. The single most impactful security tool most people are not using. Self-hostable if you want full control.
+- **[Bitwarden](https://bitwarden.com)** — open source password manager, and the first security tool I would recommend to anyone. Self-hostable if you want full control.
 - **[Proton Mail](https://proton.me/mail)** — privacy respecting email with end to end encryption. My primary email provider via a custom domain.
 - **[Proton VPN](https://protonvpn.com)** — open source VPN with a no logs policy. Part of the Proton ecosystem and audited independently.
 - **[Proton Authenticator](https://proton.me/authenticator)** — open source 2FA app with end to end encrypted backup. Replaces Google Authenticator without the privacy trade-off.

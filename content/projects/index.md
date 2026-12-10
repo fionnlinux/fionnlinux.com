@@ -15,7 +15,7 @@ imagePosition: "center"
 ---
 
 {{< lead >}}
-This page collects the projects I am building and learning from. Each one started as something I wanted to understand by doing: real tools, real workflows and real problems to solve. It grows as I do.
+This page collects the projects I am building and learning from. Each one started as something I wanted to understand by doing, and most of them taught me more by breaking than by working. It grows as I do.
 {{< /lead >}}
 
 ## fionnlinux.com
