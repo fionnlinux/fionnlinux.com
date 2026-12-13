@@ -30,20 +30,21 @@ I come from an Irish family, grew up in England, and am now a naturalised Americ
 
 ## <span class="px">What</span> This Site Is {{< icon "px-feather" >}} {#what-this-site-is}
 
-A learning journal. Certificates studied, homelabs built and tools configured all get written up here. The full [Network+ series]({{< ref "series/comptia-network+" >}}) is complete, and alongside the certs you will find posts on Linux, homelabs, virtual machines, open source and whatever I happen to be exploring, from atomic and immutable Linux to the apps on my phone.
+A learning journal. Certificates I study, things I set up and tools I configure all get written up here. The full [Network+ series]({{< ref "series/comptia-network+" >}}) is complete, and alongside the certs you will find posts on Linux, open source, privacy and whatever I happen to be exploring, from atomic and immutable Linux to the apps on my phone.
 
-It is written for anyone curious about the same things, and for future me when I forget how I did something. If something I write up saves someone else an hour of head-scratching, that's reason enough to post it.
+It is a record of what I study, for me to look back on, and a free place for anyone curious about the same things, with links to the good free resources I find along the way.
 
 ## How to Find Your Way Around
 
 - **New to all this?** The [Latest posts]({{< ref "posts" >}}) list has everything, newest first.
 - **Want a structured path?** [Series]({{< ref "series" >}}) groups posts that follow on from each other, starting with the complete Network+ series.
 - **Looking for something specific?** Press `Ctrl + K`, or tap the search icon, to search every post.
+- **Want new posts without checking back?** Follow the [RSS feed](/index.xml) in any feed reader.
 - **Want to learn more elsewhere?** The [Resources](/resources/) page has the free tools, docs and courses I actually use.
 
 ## What I'm Learning
 
-No deadlines and no fixed order. These are the certs I'm working through, for the fun of it and for the depth they bring.
+Right now I'm getting better at Bash and starting Rust, both for fun. The certs below are the longer list, with no deadlines and no fixed order.
 
 {{< timeline >}}
 
@@ -56,7 +57,7 @@ Hardware, operating systems, troubleshooting and core support skills. The genera
 {{< /timelineItem >}}
 
 {{< timelineItem icon="loader" header="CompTIA Network+" badge="In Progress" >}}
-Networking fundamentals: TCP/IP, subnetting, routing, switching and network security. A retake is on the horizon.
+Networking fundamentals: TCP/IP, subnetting, routing, switching and network security.
 {{< /timelineItem >}}
 
 {{< timelineItem icon="terminal" header="LPI Linux Essentials" badge="Next" >}}
@@ -83,15 +84,12 @@ Deep Linux administration and automation with Ansible, practised on AlmaLinux an
 
 ## <span class="px">What</span> I Run {{< icon "px-terminal" >}} {#what-i-run}
 
-- **Daily driver:** Fedora KDE
-- **Also installed:** Windows 11 on its own SSD, for learning the Windows side and taking online exams
-- **Servers and labs:** AlmaLinux virtual machines
+My setup as of December 2026.
+
+- **Laptop:** Fedora KDE as my daily driver, with Windows 11 on its own SSD for learning the Windows side and taking online exams
 - **Phone:** Fairphone 6+ with apps from F-Droid
-- **Containers:** Podman (rootless)
-- **Homelab:** AdGuard Home on my laptop for now, with the plan to move it to dedicated hardware so it covers the whole house. Uptime Kuma is on the list to rebuild in Azure when time allows.
-- **Future project:** automating my kids' computers with Ansible to keep them updated and safe. With three young boys in the house, it joins a long queue of projects, but it is a good one.
-- **Learning:** Bash, Python, Linux administration, and Windows and Microsoft administration
-- **Philosophy:** Self-hosted, open source, privacy first
+- **Everyday tools:** VSCodium, Vim and Git
+- **Self-hosted:** AdGuard Home and a Tibia server for my kids, in containers on my laptop
 - **This site:** Hugo + Blowfish theme, source on [GitHub](https://github.com/fionnlinux/fionnlinux.com) and [Codeberg](https://codeberg.org/fionnlinux/fionnlinux.com), deployed via GitHub Actions to GitHub Pages
 
 ## <span class="px">Find</span> Me {{< icon "px-mail" >}} {#find-me}
