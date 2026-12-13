@@ -5,7 +5,7 @@ draft: false
 description: "A Fedora KDE user learning Linux, networking, security and open source for the fun of it, and writing it all up for anyone curious."
 showDate: false
 showReadingTime: false
-showTableOfContents: true
+showTableOfContents: false
 showWordCount: false
 showHero: true
 heroStyle: "big"
@@ -14,7 +14,7 @@ imagePosition: "center"
 showComments: false
 ---
 
-## Who I Am
+## <span class="px">Who</span> I Am {{< icon "px-human-arms-up" >}} {#who-i-am}
 
 {{< lead >}}
 Hi, I'm Ciarán, the person behind fionnlinux. I'm not an expert, just someone who enjoys figuring out how tech works and writing it up as I go.
@@ -28,7 +28,7 @@ Before any of this, I did a four year electrical installation apprenticeship, th
 
 I come from an Irish family, grew up in England, and am now a naturalised American, raising my own family in Pennsylvania, where my wife and I home educate our three boys. When I get the chance, I write up whatever has caught my interest in the tech world, and I have come to really enjoy the blogging side of it. One day, when my boys start getting curious about computers, I hope this site is somewhere they can come to learn too.
 
-## What This Site Is
+## <span class="px">What</span> This Site Is {{< icon "px-feather" >}} {#what-this-site-is}
 
 A learning journal. Certificates studied, homelabs built and tools configured all get written up here. The full [Network+ series]({{< ref "series/comptia-network+" >}}) is complete, and alongside the certs you will find posts on Linux, homelabs, virtual machines, open source and whatever I happen to be exploring, from atomic and immutable Linux to the apps on my phone.
 
@@ -81,7 +81,7 @@ Deep Linux administration and automation with Ansible, practised on AlmaLinux an
 
 {{< /timeline >}}
 
-## What I Run
+## <span class="px">What</span> I Run {{< icon "px-terminal" >}} {#what-i-run}
 
 - **Daily driver:** Fedora KDE
 - **Also installed:** Windows 11 on its own SSD, for learning the Windows side and taking online exams
@@ -94,7 +94,7 @@ Deep Linux administration and automation with Ansible, practised on AlmaLinux an
 - **Philosophy:** Self-hosted, open source, privacy first
 - **This site:** Hugo + Blowfish theme, source on [GitHub](https://github.com/fionnlinux/fionnlinux.com) and [Codeberg](https://codeberg.org/fionnlinux/fionnlinux.com), deployed via GitHub Actions to GitHub Pages
 
-## Find Me
+## <span class="px">Find</span> Me {{< icon "px-mail" >}} {#find-me}
 
 Questions, corrections or just hello? I'd like to hear from you. The code behind this site and my projects lives on GitHub, mirrored on Codeberg.
 

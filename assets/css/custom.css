@@ -56,6 +56,18 @@ h1.mt-5.text-4xl.font-extrabold {
   }
 }
 
+/* Pixel word in page headings. Weight 400 stops a blurry fake bold */
+.px {
+  font-family: "Press Start 2P", monospace;
+  font-size: 1em;
+  font-weight: 400;
+  color: rgb(var(--color-primary-600));
+}
+
+html.dark .px {
+  color: rgb(var(--color-primary-400));
+}
+
 /* Underline links on hover */
 a:hover {
   text-decoration: underline;
@@ -140,11 +152,16 @@ div.main-menu span.icon svg {
   height: 1.7em;
 }
 
-/* Icons in the Resources page headings */
+/* Icons in page headings, in the site blue */
 .article-content h2 span.icon {
   vertical-align: middle;
   width: 1.4em;
   height: 1.4em;
+  color: rgb(var(--color-primary-600));
+}
+
+html.dark .article-content h2 span.icon {
+  color: rgb(var(--color-primary-400));
 }
 
 .article-content h2 span.icon svg {
