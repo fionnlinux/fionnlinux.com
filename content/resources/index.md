@@ -20,6 +20,8 @@ Free tools, docs and learning links I've picked up along the way. Some I use eve
 
 **Jump to:** [Linux](#linux) · [Code & Automation](#code-and-automation) · [Study](#study) · [Everyday Tools](#everyday-tools) · [Watching and Listening](#watching-and-listening) · [How This Site Is Made](#how-this-site-is-made)
 
+New to some of the words on this site? The [Glossary](/glossary/) explains them in plain English.
+
 ## <span class="px">Linux</span> {{< icon "px-terminal" >}} {#linux}
 
 ### Getting started

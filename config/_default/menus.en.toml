@@ -51,3 +51,13 @@
   name = "Tags" 
   pageRef = "tags" 
   weight = 10
+
+[[footer]]
+  name = "Glossary"
+  pageRef = "glossary"
+  weight = 20
+
+[[footer]]
+  name = "RSS"
+  url = "/index.xml"
+  weight = 40

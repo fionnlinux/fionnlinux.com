@@ -1,0 +1,313 @@
+---
+title: "Glossary"
+date: 2026-12-14
+draft: false
+description: "Plain-English explanations of the tech words that confused me when I started, from kernel and distro to DNS, VLANs and passkeys."
+showDate: false
+showReadingTime: false
+showTableOfContents: false
+showWordCount: false
+showComments: false
+showAuthor: false
+showHero: true
+heroStyle: "big"
+imagePosition: "center"
+---
+
+{{< lead >}}
+Tech is full of words that sound harder than they are. These are the ones that tripped me up, explained in plain English, with a link to the post that goes deeper where there is one.
+{{< /lead >}}
+
+**Jump to:** [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [I](#i) · [K](#k) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [Z](#z)
+
+This page grows as I write. If there's a word you'd like explained, there's a link to email me at the bottom of the page.
+
+## B
+
+### Biometrics
+
+Using your face or fingerprint to unlock a device. On a phone, your biometric data stays on the device and is never sent to websites. It unlocks the phone, or a passkey stored on it, and the phone does the rest.
+
+[Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
+
+## C
+
+### Certificate
+
+A digital ID card for a website or service. It ties a public key to a name, such as fionnlinux.com, and is signed by a certificate authority that browsers already trust. It's what sits behind the padlock in your browser's address bar.
+
+[Read more: Encryption, Certificates, and the Many Ways to Log In](/posts/encryption-certificates-and-iam/)
+
+## D
+
+### Denial-of-service (DoS)
+
+An attack that tries to knock a website or service offline rather than steal anything, by flooding it with more traffic or requests than it can handle. When the flood comes from many machines at once, it's called a distributed denial-of-service (DDoS) attack.
+
+[Read more: The Attacks Aimed at the Network Itself](/posts/network-and-protocol-attacks/)
+
+### Desktop environment
+
+The part of a Linux system you see and click: windows, panels, menus and settings. KDE Plasma and GNOME are the two best known. It sits on top of the rest of the system, so the same desktop can run on many different distros.
+
+[Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
+
+### DHCP
+
+Dynamic Host Configuration Protocol. The service that hands a device its network settings when it joins a network: an IP address, which router to use, which DNS server to ask, and how long it can keep that address before checking in again.
+
+[Read more: DHCP, SLAAC, and Keeping Clocks in Sync](/posts/dhcp-and-time/)
+
+### Distribution (distro)
+
+A complete Linux system: the kernel plus tools, apps, a desktop and default settings, packaged together and kept up to date. Fedora, Ubuntu, Linux Mint and AlmaLinux are all distros. Most are built on top of a few big base distros.
+
+[Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
+
+### DNS
+
+Domain Name System. The internet's phone book: it turns a name you can remember, like fionnlinux.com, into the IP address your device actually connects to.
+
+[Read more: The Beauty of DNS](/posts/the-beauty-of-dns/)
+
+### Driver
+
+A small piece of code that tells the kernel how to work a particular piece of hardware, such as a Wi-Fi card or a graphics card.
+
+## E
+
+### /e/OS
+
+An operating system built on Android by Murena. It removes Google's apps and services, and uses microG to stand in for some of the Google pieces that apps expect.
+
+[Read more: Leaving the iPhone](/posts/iphone-to-android-fairphone-6-plus/)
+
+### Encryption
+
+Scrambling data so only someone with the right key can read it. Data can be encrypted at rest, such as a laptop's disk, and in transit, such as a web page travelling over HTTPS.
+
+[Read more: Encryption, Certificates, and the Many Ways to Log In](/posts/encryption-certificates-and-iam/)
+
+## F
+
+### F-Droid
+
+An app store for Android that only lists free and open source apps. You install it from its own website rather than from Google Play.
+
+[Read more: Leaving the iPhone](/posts/iphone-to-android-fairphone-6-plus/)
+
+### Firewall
+
+A gatekeeper that decides which network traffic is allowed in and out, based on a set of rules. It can be a dedicated box, or software running on a router, a server or your own laptop.
+
+[Read more: From Router to Reverse Proxy](/posts/network-appliances/)
+
+### Flathub
+
+The main place to find and download Flatpak apps.
+
+### Flatpak
+
+A way of packaging an app so it runs on almost any Linux distro, whichever family it comes from. Each app runs in a sandbox, walled off from the rest of the system.
+
+[Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
+
+## I
+
+### IP address
+
+The number that identifies a device on a network, so data knows where to go. An IPv4 address is four numbers from 0 to 255 separated by dots, such as `192.168.1.20`. IPv6 is the newer, much longer format, created because the world ran out of IPv4 addresses.
+
+[Read more: IPv4 Addressing](/posts/ipv4-addressing/)
+
+## K
+
+### Kernel
+
+The core program that sits between your hardware and everything else. It loads early when the computer starts, runs the whole time, and decides what gets to use the processor, the memory and the devices. Strictly speaking, Linux is a kernel.
+
+[Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
+
+## M
+
+### MAC address
+
+A hardware address built into a network card. Switches use MAC addresses to deliver data between devices on the same local network, while IP addresses get data between networks.
+
+[Read more: From Router to Reverse Proxy](/posts/network-appliances/)
+
+### Malware
+
+Software written to cause harm, such as viruses, worms and ransomware. It often arrives through a trick, like a link in a phishing email.
+
+[Read more: Social Engineering and Malware](/posts/social-engineering-and-malware/)
+
+### microG
+
+An open source replacement for some of Google's background services on Android. It lets many apps work on phones that have no Google apps installed, such as those running /e/OS.
+
+### Multi-factor authentication (MFA)
+
+The umbrella term for signing in with two or more checks, such as a password plus a code or a passkey. Two-factor authentication is the most common kind.
+
+[Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
+
+## N
+
+### NAT
+
+Network Address Translation. How your home router lets every device in the house share the one public IP address your internet provider gives you, by swapping each device's private address for the public one on the way out.
+
+[Read more: IPv4 Addressing](/posts/ipv4-addressing/)
+
+## O
+
+### OSI model
+
+A way of splitting networking into seven layers, from the physical cable at the bottom to the app you're using at the top. It's mostly a thinking tool: it helps you work out where a problem is, one layer at a time.
+
+[Read more: Seven Layers, One Web Page, and a Movie Night That Would Not Start](/posts/osi-model/)
+
+## P
+
+### Package manager
+
+The tool that installs and updates software from your distro's repositories. On Fedora it is `dnf`. On Debian, Ubuntu and Mint it is `apt`.
+
+[Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
+
+### Passkey
+
+A way to sign in without a password. Your device creates a matched pair of keys for each website: the website keeps the public key, and the private key never leaves your device or password manager. Passkeys are resistant to phishing, because they only work on the real website.
+
+[Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
+
+### Password manager
+
+A locked vault for all your logins. It creates a long, unique password for every account and fills it in for you, so you only need to remember one strong master password.
+
+[Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
+
+### Phishing
+
+A trick where a fake email, message or website gets you to hand over your login details. Passkeys and security keys are the best protection, because there is nothing to type into a fake page.
+
+[Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
+
+### Port
+
+A number that tells a computer which service an incoming connection is for. If the IP address gets data to the right building, the port gets it to the right room. Port 443 is HTTPS, for example, and port 22 is SSH.
+
+[Read more: The Network Ports Worth Memorising](/posts/network-ports-worth-memorising/)
+
+### Public and private keys
+
+A matched pair of keys used to prove who you are. The public key is safe to share, because it can only check things. The private key stays with you and is never sent anywhere. Passkeys work this way.
+
+[Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
+
+## R
+
+### Repository (repo)
+
+An online collection of software that your distro looks after, a bit like an app store. Your system checks it for software and updates, and every package in it is signed so you know where it came from.
+
+[Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
+
+### Router
+
+A device that moves data between different networks, such as your home network and the internet. It keeps a routing table, a list of networks it knows about and which way to send traffic for each.
+
+[Read more: Routing — How Networks Decide Where Traffic Goes](/posts/routing-how-networks-decide/)
+
+## S
+
+### Sandbox
+
+A walled-off space where an app runs, separate from the rest of the system. By default the app can only see its own space, and needs permission to reach things like your files. Flatpak apps run in a sandbox.
+
+### Shell
+
+The program that reads the commands you type, runs them and shows you the result. Bash is the default on most Linux distros. Zsh and Fish are popular alternatives.
+
+[Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
+
+### Social engineering
+
+Attacking people rather than computers: tricking someone into giving away a password, clicking a link or opening a door. Phishing is the best-known kind.
+
+[Read more: Social Engineering and Malware](/posts/social-engineering-and-malware/)
+
+### SSH
+
+Secure Shell. A way to log in to another computer over the network and type commands on it, with everything encrypted along the way. It often uses public and private keys instead of a password.
+
+[Read more: VPNs, SSH, and the Other Ways Networks Let You Work Remotely](/posts/network-access-and-management/)
+
+### Subnet mask
+
+The second set of numbers that sits alongside an IPv4 address, such as `255.255.255.0`. It shows which part of the address is the network and which part is the device, like a street name and a house number.
+
+[Read more: IPv4 Addressing](/posts/ipv4-addressing/)
+
+### Sudo
+
+A command that runs another command with administrator rights. It asks for your password first. For example, `sudo dnf upgrade` updates every package on a Fedora system.
+
+### Switch
+
+A device that connects computers on the same local network and passes data between them, using MAC addresses to send each piece only where it needs to go.
+
+[Read more: From Router to Reverse Proxy](/posts/network-appliances/)
+
+### System call
+
+A request a program makes to the kernel, asking it to do something with the hardware, such as reading a file or sending data over the network. Programs never touch the hardware directly.
+
+## T
+
+### TCP and UDP
+
+The two main ways data travels across a network. TCP checks that everything arrives, in order, which suits web pages and email. UDP just sends and doesn't check, which suits video calls and games, where speed matters more than the odd missing piece.
+
+[Read more: TCP/IP — The Acronym I Ignored](/posts/tcp-ip-the-acronym-i-ignored/)
+
+### Terminal
+
+The window you type commands into. On KDE it is called Konsole. The terminal shows the text, and the shell inside it does the work.
+
+[Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
+
+### Two-factor authentication (2FA)
+
+A second check after your password, such as a code from an authenticator app, a text message or a prompt on your phone. The UK's NCSC calls it two-step verification (2SV). Both mean the same thing.
+
+[Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
+
+## V
+
+### VLAN
+
+Virtual LAN. A way of splitting one physical switch into separate networks, so devices on one VLAN can't talk directly to devices on another.
+
+[Read more: Switching and VLANs](/posts/switching-and-vlans/)
+
+### VPN
+
+Virtual Private Network. An encrypted tunnel between your device and a server somewhere else. People on your local network, and your internet provider, can see that you're connected to the VPN, but not what you're doing inside it.
+
+[Read more: What a VPN Actually Does](/posts/what-a-vpn-actually-does/)
+
+## Z
+
+### Zero Trust
+
+A security approach summed up as "never trust, always verify". Instead of trusting anything already inside the network, every request has to prove who it is and that it's allowed, every time.
+
+[Read more: Where Networking Is Heading](/posts/where-networking-is-heading/)
+
+## Suggest a Word
+
+Is there a tech word that confused you, or one you'd like explained? I'd like to hear it.
+
+{{< cta url="mailto:contact@mail.fionnlinux.com" label="Email me" style="outline" >}}

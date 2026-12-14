@@ -39,6 +39,7 @@ It is a record of what I study, for me to look back on, and a free place for any
 - **New to all this?** The [Latest posts]({{< ref "posts" >}}) list has everything, newest first.
 - **Want a structured path?** [Series]({{< ref "series" >}}) groups posts that follow on from each other, starting with the complete Network+ series.
 - **Looking for something specific?** Press `Ctrl + K`, or tap the search icon, to search every post.
+- **Stuck on a word?** The [Glossary](/glossary/) explains the tech words used across the site in plain English.
 - **Want new posts without checking back?** Follow the [RSS feed](/index.xml) in any feed reader.
 - **Want to learn more elsewhere?** The [Resources](/resources/) page collects the free tools, docs and courses I've picked up along the way.
 
