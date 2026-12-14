@@ -53,11 +53,16 @@
   weight = 10
 
 [[footer]]
+  name = "Now"
+  pageRef = "now"
+  weight = 15
+
+[[footer]]
   name = "Glossary"
   pageRef = "glossary"
   weight = 20
 
-  [[footer]]
+[[footer]]
   name = "Privacy"
   pageRef = "privacy"
   weight = 30
