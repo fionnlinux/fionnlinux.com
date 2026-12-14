@@ -44,4 +44,4 @@ options: {
 }
 {{< /chart >}}
 
-More series are on the way, and you will find each one on the [Series page]({{< ref "series" >}}) once it begins. Until then, good luck with your studying. I will be sitting the exam again myself, so good luck to us both.
+More series are on the way, and you will find each one on the [Series page]({{< ref "series" >}}). I'm getting ready to sit the exam myself, so good luck to us both.
