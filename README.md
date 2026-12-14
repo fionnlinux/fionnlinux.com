@@ -1,8 +1,8 @@
 # fionnlinux.com
 
-My study-notes site and public learning journal: CompTIA certification notes, Linux, IT support, cloud and homelab projects, written as I learn. I'm working my way from manufacturing into IT, with Linux as the passion and cloud engineering as the long-term goal.
+Source for [fionnlinux.com](https://fionnlinux.com), my personal tech blog about Linux, networking, security and open source. I write up what I'm learning, from the certs I'm studying to whatever I'm tinkering with.
 
-Built with [Hugo](https://gohugo.io) and the [Blowfish](https://blowfish.page) theme. Deployed automatically via GitHub Actions to GitHub Pages with a custom domain via Cloudflare.
+Built with [Hugo](https://gohugo.io) and the [Blowfish](https://blowfish.page) theme. Deployed by GitHub Actions to GitHub Pages, with the custom domain on Cloudflare.
 
 ## Stack
 
@@ -13,7 +13,7 @@ Built with [Hugo](https://gohugo.io) and the [Blowfish](https://blowfish.page) t
 - **Domain & CDN:** Cloudflare
 - **Analytics:** Umami (cookie-free)
 - **Comments:** Giscus, backed by GitHub Discussions
-- **Fonts:** Press Start 2P and Roboto Mono (Roboto Mono is self-hosted)
+- **Fonts:** Press Start 2P and Roboto Mono, both self-hosted
 - **Mirror:** Codeberg
 
 ## Versions
@@ -65,6 +65,13 @@ themes/blowfish/     # Blowfish theme (git submodule)
 Pushing to `main` triggers a GitHub Actions workflow that builds the site with Hugo and deploys to GitHub Pages automatically. The workflow handles Blowfish theme submodule initialisation before building. See `.github/workflows/` for the full pipeline configuration.
 
 > **Note:** This repo is my personal site, not a template. The GitHub Actions workflow requires Pages to be enabled in your repo settings before deployment will work.
+
+## Credits
+
+- [Blowfish](https://github.com/nunocoracao/blowfish) theme, MIT licence
+- [Pixelarticons](https://github.com/halfmage/pixelarticons) for the pixel icons, MIT licence
+- [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) font, SIL Open Font Licence 1.1 (licence file in `static/fonts/`)
+- [Roboto Mono](https://fonts.google.com/specimen/Roboto+Mono) font, Apache Licence 2.0
 
 ## Live Site
 
