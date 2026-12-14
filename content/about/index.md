@@ -22,7 +22,7 @@ Hi, I'm Ciarán, the person behind fionnlinux. I'm not an expert, just someone w
 
 I enjoy all things computers, but Linux is my favourite. Once I learned what it was, I fully embraced open source, and I have not looked back. I came to it later than a lot of people, and I am still learning something new most weeks. Alongside it I am working through networking, security, a bit of cloud and the Windows side of things, mostly because I am curious how it all fits together.
 
-I also think a lot about the software I use. Where I can, I pick tools that respect privacy and do not quietly hand my data to advertisers and data brokers, and open source makes that easier, because you can see what software is doing rather than taking it on trust. Someday I would love to go from just using open source to contributing back to it.
+I also think a lot about the software I use. Where I can, I pick tools that respect privacy and do not quietly hand my data to advertisers and data brokers, and open source makes that easier, because you can see what software is doing rather than taking it on trust. This site is my small way of giving something back: everything here is free, for anyone curious, whatever their background. Someday I would love to go further and contribute to open source projects directly.
 
 Before any of this, I did a four year electrical installation apprenticeship, then spent eight years in manufacturing, two in production and six in the warehouse. Fault finding on the tools taught me to slow down, check one thing at a time and not assume. I try to bring the same habit to troubleshooting a computer, with mixed success.
 
