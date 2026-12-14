@@ -74,12 +74,15 @@ h1.mt-5.text-4xl.font-extrabold {
   }
 }
 
-/* Pixel word in page headings. Weight 400 stops a blurry fake bold */
+/* Pixel word in page headings. Weight 400 stops a blurry fake bold,
+   top drops it onto the same line as the rest of the heading */
 .px {
   font-family: "Press Start 2P", monospace;
   font-size: 1em;
   font-weight: 400;
   color: rgb(var(--color-primary-600));
+  position: relative;
+  top: 0.125em;
 }
 
 html.dark .px {
@@ -170,9 +173,11 @@ div.main-menu span.icon svg {
   height: 1.7em;
 }
 
-/* Icons in page headings, in the site blue */
+/* Icons in page headings, in the site blue and centred on the text */
 .article-content h2 span.icon {
   vertical-align: middle;
+  position: relative;
+  top: -0.08em;
   width: 1.4em;
   height: 1.4em;
   color: rgb(var(--color-primary-600));
