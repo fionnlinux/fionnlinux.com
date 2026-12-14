@@ -46,6 +46,14 @@ span.text-base.font-medium {
   line-height: 1.8;
 }
 
+/* Tighter tagline spacing on phones */
+@media (max-width: 639px) {
+  .landing-rise.mb-5 {
+    letter-spacing: 0.1em;
+    word-spacing: -0.4em;
+  }
+}
+
 /* Pixel crown above the homepage tagline. 3rem = 48px, so it stays sharp */
 .px-crown {
   display: block;
