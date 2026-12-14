@@ -15,7 +15,7 @@ If you are studying the same certification, these are meant to be read in order 
 
 One honest note: I am still working towards passing the exam myself, so these are a learner's study notes, not an expert's guide. They work best alongside free material like Professor Messer's course, and I keep a list of what I use on the [Resources page](/resources/). If something here is wrong, tell me.
 
-The five domains are not weighted equally on the actual exam. Troubleshooting and the foundational concepts domain carry the most weight between them, which is roughly why this series ended up as long as it did in those two areas specifically.
+The five domains are not weighted equally on the actual exam. Troubleshooting and the foundational concepts domain carry the most weight between them, which is roughly why this series ended up as long as it did in those two areas specifically. The chart below shows each domain's share of the N10-009 exam, as of December 2026.
 
 {{< chart >}}
 type: 'bar',
@@ -44,4 +44,4 @@ options: {
 }
 {{< /chart >}}
 
-More series are on the way, starting with LPI Linux Essentials, and you will find each one on the [Series page]({{< ref "series" >}}) once it begins. Until then, good luck with your studying. I will be sitting the exam again myself soon, so we are in this together.
+More series are on the way, and you will find each one on the [Series page]({{< ref "series" >}}) once it begins. Until then, good luck with your studying. I will be sitting the exam again myself, so good luck to us both.
