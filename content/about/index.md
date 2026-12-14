@@ -44,7 +44,7 @@ It is a record of what I study, for me to look back on, and a free place for any
 
 ## What I'm Learning
 
-Right now I'm getting better at Bash and starting Rust, both for fun. The certs below are the longer list, with no deadlines and no fixed order.
+Right now I'm learning to code, starting with Bash and Rust, both for fun. The certs below are the longer list, with no deadlines and no fixed order.
 
 {{< timeline >}}
 
