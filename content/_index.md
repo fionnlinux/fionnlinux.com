@@ -1,8 +1,8 @@
 ---
 title: "Learning tech in public, for the fun of it."
-description: "A personal tech blog: Linux, networking, security and open source, from homelab projects to the certifications I'm studying, written up for anyone curious."
-heroCaption: "One Kernel to Rule Them All"
-heroLead: "Linux, networking, security and open source, from homelabs and VMs to the certs I'm studying. Written up as I learn them, for anyone curious."
+description: "A personal tech blog: Linux, networking, security and open source, from the certs I'm studying to whatever I'm tinkering with, written up for anyone curious."
+heroCaption: '<span class="px-crown" aria-hidden="true"></span>One Kernel to Rule Them All'
+heroLead: "Linux, networking, security and open source, from the certs I'm studying to whatever I'm tinkering with. Written up as I learn them, for anyone curious."
 heroButtons:
   - label: "Start with Network+"
     url: "/series/comptia-network+/"
@@ -28,7 +28,7 @@ The full CompTIA Network+ series, objective by objective, in plain English.
 The free tools and learning material I actually use, from Linux to cloud.
 {{< /feature >}}
 {{< feature icon="git-branch" title="Projects" url="/projects/" label="See projects" >}}
-Scripts, dotfiles and homelab work, mirrored on GitHub and Codeberg.
+Scripts, dotfiles and small projects I tinker with, mirrored on GitHub and Codeberg.
 {{< /feature >}}
 {{< feature icon="robot-face" title="About" url="/about/" label="About me" >}}
 Who I am, what I'm learning, and why I write it all up.

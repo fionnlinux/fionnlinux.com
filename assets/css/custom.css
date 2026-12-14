@@ -1,10 +1,17 @@
-/* Fonts: Press Start 2P loads in extend-head.html, Roboto Mono is
-   self-hosted in static/fonts */
+/* Fonts: Press Start 2P and Roboto Mono, both self-hosted in static/fonts */
 
 @font-face {
   font-family: "Roboto Mono";
   src: url("/fonts/roboto-mono-latin-wght-normal.woff2") format("woff2");
   font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Press Start 2P";
+  src: url("/fonts/press-start-2p-regular.ttf") format("truetype");
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
@@ -37,6 +44,17 @@ span.text-base.font-medium {
   font-family: "Press Start 2P", monospace;
   font-size: 1rem;
   line-height: 1.8;
+}
+
+/* Pixel crown above the homepage tagline. 3rem = 48px, so it stays sharp */
+.px-crown {
+  display: block;
+  width: 3rem;
+  height: 3rem;
+  margin: 0 auto 0.75rem;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M3 3h2v12H3zm16 0h2v12h-2zm-8 0h2v2h-2zM9 5h2v2H9zM5 5h2v2H5zM3 3h2v2H3zm4 4h2v2H7zm6-2h2v2h-2zm2 2h2v2h-2zm2-2h2v2h-2zM5 15h14v2H5zm-2 4h18v2H3z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M3 3h2v12H3zm16 0h2v12h-2zm-8 0h2v2h-2zM9 5h2v2H9zM5 5h2v2H5zM3 3h2v2H3zm4 4h2v2H7zm6-2h2v2h-2zm2 2h2v2h-2zm2-2h2v2h-2zM5 15h14v2H5zm-2 4h18v2H3z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 /* Page and post titles */
@@ -294,6 +312,14 @@ a.inline-flex.rounded-xl.px-5.py-3[href^="mailto:"] {
   .not-prose.grid article.group > a {
     align-self: center;
   }
+}
+
+/* Homepage stat numbers in pixel. 2rem = 32px, so they stay sharp */
+.not-prose.grid p.text-4xl.font-black {
+  font-family: "Press Start 2P", monospace;
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.5;
 }
 
 /* Homepage stat and feature text: a bit bigger, brighter in dark mode */
