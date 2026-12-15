@@ -15,7 +15,7 @@ imagePosition: "center"
 ---
 
 {{< lead >}}
-Free tools, docs and learning links I've picked up along the way. Some I use every day, and some I've saved for when I get to them. Hopefully a few are handy for you too.
+Free tools, docs and learning links I've picked up along the way. Some I use every day, and some I've saved to try next. I hope a few help you too.
 {{< /lead >}}
 
 **Jump to:** [Linux](#linux) · [Code & Automation](#code-and-automation) · [Study](#study) · [Everyday Tools](#everyday-tools) · [Watching and Listening](#watching-and-listening) · [How This Site Is Made](#how-this-site-is-made)
