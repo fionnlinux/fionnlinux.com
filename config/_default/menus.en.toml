@@ -37,6 +37,12 @@
   parent = "series"
   weight = 10
 
+[[main]]
+  name = "Red Ramble"
+  pageRef = "series/red-ramble"
+  parent = "series"
+  weight = 20
+
 [[main]] 
   name = "Projects" 
   pageRef = "projects" 
