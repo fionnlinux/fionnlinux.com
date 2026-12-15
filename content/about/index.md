@@ -2,7 +2,7 @@
 title: "About"
 date: 2026-05-19
 draft: false
-description: "A Fedora KDE user learning Linux, networking, security and open source for the fun of it, and writing it all up for anyone curious."
+description: "A Fedora KDE user exploring technology through certifications and tinkering, and writing it up as a free place for anyone to start."
 showDate: false
 showReadingTime: false
 showTableOfContents: false
@@ -17,22 +17,24 @@ showComments: false
 ## <span class="px">Who</span> I Am {{< icon "px-human-arms-up" >}} {#who-i-am}
 
 {{< lead >}}
-Hi, I'm Ciarán, the person behind fionnlinux. I'm not an expert, just someone who enjoys figuring out how tech works and writing it up as I go.
+Hi, I'm Ciarán, the person behind fionnlinux. I enjoy figuring out how tech works and writing it up as I go.
 {{< /lead >}}
 
 I enjoy all things computers, but Linux is my favourite. Once I learned what it was, I fully embraced open source, and I have not looked back. I came to it later than a lot of people, and I am still learning something new most weeks. Alongside it I am working through networking, security, a bit of cloud and the Windows side of things, mostly because I am curious how it all fits together.
 
 I also think a lot about the software I use. Where I can, I pick tools that respect privacy and do not quietly hand my data to advertisers and data brokers, and open source makes that easier, because you can see what software is doing rather than taking it on trust. This site is my small way of giving something back: everything here is free, for anyone curious, whatever their background. Someday I would love to go further and contribute to open source projects directly.
 
-Before any of this, I did a four year electrical installation apprenticeship, then spent eight years in manufacturing, two in production and six in the warehouse. Fault finding on the tools taught me to slow down, check one thing at a time and not assume. I try to bring the same habit to troubleshooting a computer, with mixed success.
+My day job is in a warehouse, where I mostly drive a forklift. I've been in manufacturing for eight years, and before that I did a four year electrical installation apprenticeship. Computers are my hobby, and I spend a good part of every shift driving around thinking about what I'll tinker with once I get home.
 
-I come from an Irish family, grew up in England, and am now a naturalised American, raising my own family in Pennsylvania, where my wife and I home educate our three boys. When I get the chance, I write up whatever has caught my interest in the tech world, and I have come to really enjoy the blogging side of it. One day, when my boys start getting curious about computers, I hope this site is somewhere they can come to learn too.
+I come from an Irish family, grew up in England, and am now a naturalised American, raising my own family in Pennsylvania, where my wife and I home educate our three boys. I write up whatever has caught my interest in the tech world, and I have come to really enjoy the blogging side of it. One day, when my boys start getting curious about computers, I hope this site is somewhere they can come to learn too.
 
 ## <span class="px">What</span> This Site Is {{< icon "px-feather" >}} {#what-this-site-is}
 
-A learning journal. Certificates I study, things I set up and tools I configure all get written up here. The full [Network+ series]({{< ref "series/comptia-network+" >}}) is complete, and alongside the certs you will find posts on Linux, open source, privacy and whatever I happen to be exploring, from atomic and immutable Linux to the apps on my phone.
+My personal tech blog, and the place I wish I'd had when I started: one free site where you can begin learning about technology, without piecing it together from a dozen places or guessing what the words mean.
 
-It is a record of what I study, for me to look back on, and a free place for anyone curious about the same things, with links to the good free resources I find along the way.
+Most of it is built around series that follow mainstream certifications. Certs are an affordable way to get your feet wet, and they give a clear path through a subject, so the [Network+ series]({{< ref "series/comptia-network+" >}}) goes through the whole exam, one post at a time. In between, I write about whatever tech I'm exploring, from deeper dives into a single topic to quick [Red Ramble]({{< ref "series/red-ramble" >}}) posts about what I'm tinkering with right now.
+
+It's all written as I learn it, so expect a learner's eye rather than an expert's. Where someone else already teaches something well, I point you to them.
 
 ## How to Find Your Way Around
 
@@ -46,40 +48,24 @@ It is a record of what I study, for me to look back on, and a free place for any
 
 ## What I'm Learning
 
-Right now I'm learning to code, starting with Bash and Rust, both for fun. The certs below are the longer list, with no deadlines and no fixed order.
+Right now I'm learning to code, starting with Bash and Rust. I take certs for fun too, fitting them in whenever I can, and one day I'd like to try some cloud and Red Hat ones. Here's where I'm up to.
 
 {{< timeline >}}
 
 {{< timelineItem icon="check" header="CompTIA ITF+" badge="Completed" >}}
-Foundation certification. The starting point.
+Where I started: the basics of computers and IT.
 {{< /timelineItem >}}
 
 {{< timelineItem icon="check" header="CompTIA A+" badge="Completed" >}}
-Hardware, operating systems, troubleshooting and core support skills. The generalist baseline.
+Hardware, operating systems and troubleshooting.
 {{< /timelineItem >}}
 
 {{< timelineItem icon="loader" header="CompTIA Network+" badge="In Progress" >}}
-Networking fundamentals: TCP/IP, subnetting, routing, switching and network security.
+Networking fundamentals. All 31 posts are up, and I'm getting ready to sit the exam.
 {{< /timelineItem >}}
 
-{{< timelineItem icon="terminal" header="LPI Linux Essentials" badge="Next" >}}
-The basics of Linux and open source, taken for fun straight after Network+.
-{{< /timelineItem >}}
-
-{{< timelineItem icon="shield" header="CompTIA Security+" badge="Planned" >}}
-Security concepts, threats, incident response and cryptography.
-{{< /timelineItem >}}
-
-{{< timelineItem icon="cloud" header="AZ-900" badge="Planned" subheader="Microsoft Azure Fundamentals" >}}
-Cloud concepts and Azure's core services.
-{{< /timelineItem >}}
-
-{{< timelineItem icon="layers" header="SC-900" badge="Planned" subheader="Security, Compliance and Identity Fundamentals" >}}
-Identity, security tooling and compliance in Microsoft's cloud.
-{{< /timelineItem >}}
-
-{{< timelineItem icon="server" header="RHCSA, then RHCE" badge="Planned" subheader="Red Hat" >}}
-Deep Linux administration and automation with Ansible, practised on AlmaLinux and RHEL, and on my own machines at home.
+{{< timelineItem icon="star" header="Linux Essentials or Security+" badge="Next" >}}
+Not decided yet.
 {{< /timelineItem >}}
 
 {{< /timeline >}}

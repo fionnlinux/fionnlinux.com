@@ -12,7 +12,7 @@ autoSwitchAppearance = true
 
 [author]
   name = "fionnlinux"
-  bio = "Linux, networking, security and open source, learned for the fun of it and written up for anyone curious."
+  bio = "Exploring technology through certifications and tinkering, and writing it up as a free place for anyone to start."
   links = [
     {github = "https://github.com/fionnlinux"},
     {codeberg = "https://codeberg.org/fionnlinux"},

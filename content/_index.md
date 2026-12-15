@@ -1,8 +1,8 @@
 ---
 title: "Learning tech in public, for the fun of it."
-description: "A personal tech blog: Linux, networking, security and open source, from the certs I'm studying to whatever I'm tinkering with, written up for anyone curious."
+description: "My personal tech blog, and a free place to start learning technology: structured series that follow mainstream certifications, plus deep dives and rambles on whatever I'm exploring."
 heroCaption: '<span class="px-crown" aria-hidden="true"></span>One Kernel to Rule Them All'
-heroLead: "Linux, networking, security and open source, from the certs I'm studying to whatever I'm tinkering with. Written up as I learn them, for anyone curious."
+heroLead: "My personal tech blog, and a free place to start learning technology. Structured series that follow mainstream certifications, deep dives and rambles on whatever I'm exploring, and pointers to the best free resources along the way."
 heroButtons:
   - label: "Start with Network+"
     url: "/series/comptia-network+/"

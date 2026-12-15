@@ -1,6 +1,6 @@
 # fionnlinux.com
 
-Source for [fionnlinux.com](https://fionnlinux.com), my personal tech blog about Linux, networking, security and open source. I write up what I'm learning, from the certs I'm studying to whatever I'm tinkering with.
+Source for [fionnlinux.com](https://fionnlinux.com), my personal tech blog and a free place to start learning technology: structured series that follow mainstream certifications, plus deep dives and rambles on whatever I'm exploring.
 
 Built with [Hugo](https://gohugo.io) and the [Blowfish](https://blowfish.page) theme. Deployed by GitHub Actions to GitHub Pages, with the custom domain on Cloudflare.
 
@@ -51,7 +51,10 @@ config/_default/     # Hugo and theme configuration
 content/
 ├── _index.md        # Homepage
 ├── about/           # About page
+├── glossary/        # Glossary page
+├── now/             # Now page
 ├── posts/           # Blog posts
+├── privacy/         # Privacy page
 ├── projects/        # Projects page
 ├── resources/       # Resources page
 └── series/          # Series pages
