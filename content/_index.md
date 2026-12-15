@@ -4,28 +4,31 @@ description: "My personal tech blog, and a free place to start learning technolo
 heroCaption: '<span class="px-crown" aria-hidden="true"></span>One Kernel to Rule Them All'
 heroLead: "My personal tech blog, and a free place to start learning technology. Structured series that follow mainstream certifications, deep dives and rambles on whatever I'm exploring, and pointers to the best free resources along the way."
 heroButtons:
-  - label: "Start with Network+"
-    url: "/series/comptia-network+/"
+  - label: "Start here"
+    url: "/start-here/"
   - label: "Latest posts"
     url: "/posts/"
-    style: "outline"
-  - label: "GitHub"
-    url: "https://github.com/fionnlinux"
     style: "outline"
 ---
 
 {{< stats >}}
 {{< stat value="31" label="Network+ posts" >}}Every objective, one post at a time.{{< /stat >}}
-{{< stat value="2" label="Certs earned" >}}CompTIA ITF+ and A+, with Network+ next.{{< /stat >}}
+{{< stat value="40+" label="Glossary terms" >}}Tech words explained in plain English.{{< /stat >}}
 {{< stat value="∞" label="Things left to learn" >}}Linux, security, cloud and open source, with plenty still to explore.{{< /stat >}}
 {{< /stats >}}
 
 {{< feature-grid >}}
-{{< feature icon="network-signal" title="Network+" url="/series/comptia-network+/" label="Read the series" >}}
-The full CompTIA Network+ series, objective by objective, in plain English.
+{{< feature icon="px-book-open" title="Series" url="/series/" label="Browse series" >}}
+Follow a subject from start to finish, beginning with the complete Network+ series.
+{{< /feature >}}
+{{< feature icon="px-text-start-a" title="Glossary" url="/glossary/" label="Look up a word" >}}
+The tech words used across the site, explained in plain English.
 {{< /feature >}}
 {{< feature icon="tea" title="Resources" url="/resources/" label="Browse resources" >}}
-The free tools and learning material I actually use, from Linux to cloud.
+The best free courses, docs and tools I've found, from Linux to cloud.
+{{< /feature >}}
+{{< feature icon="px-message-text" title="Red Ramble" url="/series/red-ramble/" label="Read the rambles" >}}
+Whatever in tech has my attention at the time, red hot and fresh off the press.
 {{< /feature >}}
 {{< feature icon="git-branch" title="Projects" url="/projects/" label="See projects" >}}
 Scripts, dotfiles and small projects I tinker with, mirrored on GitHub and Codeberg.
