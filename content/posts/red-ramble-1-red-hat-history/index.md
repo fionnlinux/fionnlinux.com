@@ -17,7 +17,7 @@ showComments: true
 How did one person's Linux CDs turn into an enterprise giant, with a whole family of distros growing up around it?
 {{< /lead >}}
 
-Welcome to Red Ramble, a weekly ramble about the Fedora and RHEL family of Linux. Posts #1 to #10 build up the basics in order, starting with how the family began. After that, it gets looser: commands, news and whatever I've been poking at that week.
+Welcome to Red Ramble, where I ramble about whatever in tech has my attention at the time. Red as in red hot, fresh off the press. For the first one, it felt right to start with where my daily driver comes from: the Fedora and RHEL family of Linux.
 
 ## Why this family
 
@@ -86,7 +86,5 @@ All checked in December 2026:
 - [Furthering the evolution of CentOS Stream](https://www.redhat.com/en/blog/furthering-evolution-centos-stream), Red Hat's 2023 announcement
 - [Keeping Open Source Open](https://rockylinux.org/news/keeping-open-source-open), Rocky Linux's response
 - [The Future of AlmaLinux is Bright](https://almalinux.org/blog/future-of-almalinux/), AlmaLinux's response
-
-Next time in Red Ramble #2: how Fedora, CentOS Stream, RHEL, AlmaLinux, Rocky and Universal Blue fit together today.
 
 Spotted a mistake or have a question? Leave a comment below or email me.
