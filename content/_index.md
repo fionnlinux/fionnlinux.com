@@ -1,8 +1,8 @@
 ---
 title: "Learning tech in public, for the fun of it."
-description: "My personal tech blog, and a free place to start learning technology: structured series that follow mainstream certifications, plus deep dives and rambles on whatever I'm exploring."
+description: "My personal blog, with curated paths and resources to help you find your feet in tech: structured series that follow mainstream certifications, plus deep dives and rambles on whatever I'm exploring."
 heroCaption: '<span class="px-crown" aria-hidden="true"></span>One Kernel to Rule Them All'
-heroLead: "My personal tech blog, and a free place to start learning technology. Structured series that follow mainstream certifications, deep dives and rambles on whatever I'm exploring, and pointers to the best free resources along the way."
+heroLead: "My personal blog, with curated paths and resources to help you find your feet."
 heroButtons:
   - label: "Start here"
     url: "/start-here/"
@@ -25,7 +25,7 @@ Follow a subject from start to finish, beginning with the complete Network+ seri
 The tech words used across the site, explained in plain English.
 {{< /feature >}}
 {{< feature icon="tea" title="Resources" url="/resources/" label="Browse resources" >}}
-The best free courses, docs and tools I've found, from Linux to cloud.
+The best courses, docs and tools I've found, from Linux to cloud.
 {{< /feature >}}
 {{< feature icon="px-message-text" title="Red Ramble" url="/series/red-ramble/" label="Read the rambles" >}}
 Whatever in tech has my attention at the time, red hot and fresh off the press.
