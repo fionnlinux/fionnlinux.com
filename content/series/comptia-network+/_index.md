@@ -2,6 +2,9 @@
 title: "CompTIA Network+"
 description: "The complete CompTIA Network+ (N10-009) series, in exam objective order: networking fundamentals through to troubleshooting, written as I studied."
 showTableOfContents: false
+showDate: false
+showWordCount: false
+showReadingTime: false
 showHero: true
 heroStyle: "big"
 imagePosition: "center"
