@@ -45,7 +45,7 @@ New to some of the words on this site? The [Glossary](/glossary/) explains them 
 
 ### Raspberry Pi
 
-A Raspberry Pi is on my shopping list, for projects with the kids and as a small house PC, so this is where I will be starting.
+A Raspberry Pi is a small, low-power computer and a popular first step into tinkering, home projects and running your own services. These are the official places to start.
 
 - [Raspberry Pi Documentation](https://www.raspberrypi.com/documentation/) — the official docs, from getting started and installing an operating system to remote access over SSH, plus a Linux section for beginners.
 - [Raspberry Pi Imager](https://www.raspberrypi.com/software/) — the official tool for putting an operating system onto an SD card.
