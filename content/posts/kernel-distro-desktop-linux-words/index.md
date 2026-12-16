@@ -81,7 +81,7 @@ This is the thing I wish someone had told me before I started. Most distros are 
 | Debian | Debian | Ubuntu, and through Ubuntu, Linux Mint and Zorin OS |
 | Red Hat | Fedora and Red Hat Enterprise Linux (RHEL) | Fedora is where new ideas are tried before they reach RHEL, and AlmaLinux is built to be compatible with RHEL |
 
-So Mint, the distro I started on, is built on Ubuntu, which is built on Debian. The kids' computers run [Zorin OS](https://zorin.com/os/), which is also built on Ubuntu. And the AlmaLinux virtual machines I use for lab work come from the Red Hat side of the family.
+So Mint, the distro I started on, is built on Ubuntu, which is built on Debian. The kids' computers run [Zorin OS](https://zorin.com/os/), which is also built on Ubuntu. And AlmaLinux, which I plan to use for lab work, comes from the Red Hat side of the family.
 
 Once I saw it that way, the hundreds of distros stopped feeling overwhelming. Within a family they share the same way of packaging software and most of the same tools. What changes is the packaging around them: which apps come pre-chosen for you, how it looks, and how quickly it updates.
 
