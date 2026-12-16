@@ -15,7 +15,7 @@ imagePosition: "center"
 ---
 
 {{< lead >}}
-What I'm focused on right now. Last updated 15 December 2026. {{< icon "px-tea" >}}
+What I'm focused on right now. Last updated 16 December 2026. {{< icon "px-tea" >}}
 {{< /lead >}}
 
 My About page says who I am. This page is what I'm up to at the moment, a habit borrowed from lots of personal sites. I update it every few weeks.
@@ -24,11 +24,11 @@ My About page says who I am. This page is what I'm up to at the moment, a habit 
 
 - **Network+.** I'm working through Dion Training's practice exams and performance-based questions to get ready for the exam. The whole [Network+ series]({{< ref "series/comptia-network+" >}}) is already up if you're studying too.
 - **Bash and Rust.** Early days with both. I'm getting to grips with Bash on my own machines, and Rust is next.
-- **Writing more often.** Since moving back to the US, I'm aiming to post more regularly, including Red Ramble, short posts about whatever in tech has my attention at the time.
+- **Writing more often.** Since moving back to the US, I'm aiming to post more regularly, including Red Ramble, short posts about whatever in tech has my attention at the time. I've also added a [Start Here](/start-here/) page for anyone new to the site.
 
 ## Tinkering
 
-- **AerynOS in a VM.** My next project is installing AerynOS in a virtual machine, to see how a newer atomic distro deals with things like updates that break your system, and whether I could use it every day. I'll write it up as I go. My Irish side wants to like it already: the project says Aeryn is a form of Erin, which means Ireland in Irish.
+- **AerynOS in a VM.** My next project is installing AerynOS in a virtual machine, to see how a newer atomic distro deals with things like updates that break your system, and whether I could use it every day. I'll write it up as I go. Once it's running, I'd like to learn how AerynOS packages are made, starting with a few for my own local repository. My Irish side wants to like it already: the project says Aeryn is a form of Erin, which means Ireland in Irish.
 
 ## Listening and Reading
 
