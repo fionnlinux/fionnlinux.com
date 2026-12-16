@@ -39,7 +39,7 @@ Not part of a path, just good places to dip in:
 
 ## Learn alongside
 
-Where someone else already teaches something well, I'd rather point you to them. The [Resources](/resources/) page collects the best free courses, docs and tools I've found.
+Where someone else already teaches something well, I'd rather point you to them. The [Resources](/resources/) page collects the best courses, docs and tools I've found.
 
 ## See what I'm up to
 

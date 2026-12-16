@@ -2,7 +2,7 @@
 title: "Red Ramble #2: Why I'm Building the Site I Wish I'd Had"
 date: 2026-12-15
 draft: false
-description: "Why this site follows certifications, explains the words, and points to the best free resources: the starter kit I wanted when I began learning tech."
+description: "Why this site follows certifications, explains the words, and points to the best resources: the starter kit I wanted when I began learning tech."
 tags: ["personal", "comptia"]
 series: ["Red Ramble"]
 series_order: 2
@@ -24,7 +24,7 @@ That structure is what got me going. I like knowing what I'm meant to learn next
 
 The hardest part early on wasn't any single topic. It was the words. I'd read a blog post or listen to a podcast and feel like a passenger listening to a foreign language: everyone around me knew what was going on, and I was nodding along.
 
-I wanted a starter kit, something to get me grounded so I could build on it. That's partly why I began with CompTIA ITF+, to give myself a base. Looking back, I wish I'd gone straight to A+. Most of ITF+ overlapped with it, and the parts that didn't, I mostly knew already. That's just my experience, though. If you're starting from absolute zero, a gentler first step might suit you better.
+I wanted a starter kit, something to get me grounded so I could build on it. That's partly why I began with CompTIA ITF+, to give myself a base. Looking back, I wish I'd gone straight to A+. Most of ITF+ overlapped with it, and the parts that didn't, I mostly knew already. That's just my experience, though. Everyone starts from a different place, so if ITF+ feels like the right first step for you, go for it.
 
 ## What helped, and what didn't
 
@@ -36,7 +36,7 @@ I also read an A+ book from cover to cover. In hindsight, that probably wasn't t
 
 This site is my go at the starter kit I wanted. The series follow mainstream certifications, because they give a clear path, starting with the [Network+ series]({{< ref "series/comptia-network+" >}}). The posts explain things in plain words, and the [Glossary](/glossary/) is there for the moments when a word stops you in your tracks.
 
-What I'm not trying to do is replace the people who already teach this brilliantly. When someone does it better, I'll point you to them, and the [Resources](/resources/) page collects the best free ones I've found.
+What I'm not trying to do is replace the people who already teach this brilliantly. When someone does it better, I'll point you to them, and the [Resources](/resources/) page collects the best ones I've found.
 
 If you're here because you looked up what a word means, or because you're starting your first cert, I hope you stay a while. And if you're not studying for anything at all and are just curious, there's plenty here for you too. That's mostly what I'm doing myself: learning for the fun of it, enjoying the blogging along the way, and getting to understand the technology my boys are growing up with.
 

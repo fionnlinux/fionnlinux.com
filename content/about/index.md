@@ -38,13 +38,14 @@ It's all written as I learn it, so expect a learner's eye rather than an expert'
 
 ## How to Find Your Way Around
 
-- **New to all this?** The [Latest posts]({{< ref "posts" >}}) list has everything, newest first.
+- **New here?** The [Start Here](/start-here/) page is the best place to begin.
+- **Want to see everything?** The [Latest posts]({{< ref "posts" >}}) list has every post, newest first.
 - **Curious what I'm up to?** The [Now](/now/) page has what I'm learning and tinkering with at the moment.
 - **Want a structured path?** [Series]({{< ref "series" >}}) groups posts that follow on from each other, starting with the complete Network+ series.
 - **Looking for something specific?** Press `Ctrl + K`, or tap the search icon, to search every post.
 - **Stuck on a word?** The [Glossary](/glossary/) explains the tech words used across the site in plain English.
 - **Want new posts without checking back?** Follow the [RSS feed](/index.xml) in any feed reader.
-- **Want to learn more elsewhere?** The [Resources](/resources/) page collects the free tools, docs and courses I've picked up along the way.
+- **Want to learn more elsewhere?** The [Resources](/resources/) page collects the tools, docs and courses I've picked up along the way.
 
 ## What I'm Learning
 

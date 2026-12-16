@@ -2,7 +2,7 @@
 title: "Resources"
 date: 2026-05-26
 draft: false
-description: "Free tools, docs and learning links for Linux, coding, certification study and everyday privacy, picked up along the way."
+description: "Tools, docs and learning links for Linux, coding, certification study and everyday privacy, picked up along the way."
 showDate: false
 showReadingTime: false
 showTableOfContents: false
@@ -15,7 +15,7 @@ imagePosition: "center"
 ---
 
 {{< lead >}}
-Free tools, docs and learning links I've picked up along the way. Some I use every day, and some I've saved to try next. I hope a few help you too.
+Tools, docs and learning links I've picked up along the way. Some I use every day, and some I've saved to try next. I hope a few help you too.
 {{< /lead >}}
 
 **Jump to:** [Linux](#linux) · [Code & Automation](#code-and-automation) · [Study](#study) · [Everyday Tools](#everyday-tools) · [Watching and Listening](#watching-and-listening) · [How This Site Is Made](#how-this-site-is-made)
