@@ -225,6 +225,25 @@ html.dark .article-content h2 span.icon {
     width: clamp(20px, 6.8vw, 28px);
     height: clamp(20px, 6.8vw, 28px);
   }
+
+  /* Dropdown menu: solid background, lined up with the header's edges,
+     and text sized like the header */
+  #mobile-menu-dialog.mobile-menu-style-dropdown {
+    background-color: rgb(var(--color-neutral-50));
+    inset-inline-end: calc(-1rem - 1px);
+  }
+
+  .dark #mobile-menu-dialog.mobile-menu-style-dropdown {
+    background-color: rgb(var(--color-neutral-800));
+  }
+
+  #mobile-menu-dialog.mobile-menu-style-dropdown span.text-2xl {
+    font-size: clamp(16px, 5vw, 20px);
+  }
+
+  #mobile-menu-dialog.mobile-menu-style-dropdown span.text-lg {
+    font-size: clamp(14px, 4.2vw, 16px);
+  }
 }
 
 /* Homepage headline on small phones */

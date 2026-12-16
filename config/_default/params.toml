@@ -12,7 +12,7 @@ autoSwitchAppearance = true
 
 [author]
   name = "fionnlinux"
-  bio = "Exploring technology through certifications and tinkering, and writing it up as a free place for anyone to start."
+  bio = "Exploring technology through certifications and tinkering, with curated paths and resources to help you find your feet."
   links = [
     {github = "https://github.com/fionnlinux"},
     {codeberg = "https://codeberg.org/fionnlinux"},
@@ -45,6 +45,7 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
 
 [header]
   layout = "floating"
+  mobileMenuStyle = "dropdown"
 
 [footer]
   showMenu = true
