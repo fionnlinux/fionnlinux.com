@@ -18,9 +18,17 @@ imagePosition: "center"
 Tech is full of words that sound harder than they are. These are the ones that tripped me up, explained in plain English, with a link to the post that goes deeper where there is one.
 {{< /lead >}}
 
-**Jump to:** [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [I](#i) · [K](#k) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [Z](#z)
+**Jump to:** [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [I](#i) · [K](#k) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [Z](#z)
 
 This page grows as I write. If there's a word you'd like explained, there's a link to email me at the bottom of the page.
+
+## A
+
+### ABI
+
+Application Binary Interface. The agreed way a ready-to-run program talks to the system's libraries and kernel. If two systems share the same ABI, a program built for one runs on the other without being rebuilt. AlmaLinux aims to be ABI compatible with RHEL, so software built for RHEL runs the same on AlmaLinux.
+
+[Read more: Red Ramble #1](/posts/red-ramble-1-red-hat-history/)
 
 ## B
 
@@ -31,6 +39,12 @@ Using your face or fingerprint to unlock a device. On a phone, your biometric da
 [Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
 
 ## C
+
+### CentOS Stream
+
+The distro where the next minor version of RHEL is developed in the open, a step ahead of RHEL rather than behind it. Since 2023, it has been the only public home for RHEL-related source code.
+
+[Read more: Red Ramble #1](/posts/red-ramble-1-red-hat-history/)
 
 ### Certificate
 
@@ -208,11 +222,23 @@ A matched pair of keys used to prove who you are. The public key is safe to shar
 
 ## R
 
+### Rebuild
+
+A distro made by taking another distro's published source code and building it again, without that distro's name and logos. CentOS Linux was a rebuild of RHEL, and AlmaLinux and Rocky Linux started out as free rebuilds of it.
+
+[Read more: Red Ramble #1](/posts/red-ramble-1-red-hat-history/)
+
 ### Repository (repo)
 
 An online collection of software that your distro looks after, a bit like an app store. Your system checks it for software and updates, and every package in it is signed so you know where it came from.
 
 [Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
+
+### RHEL
+
+Red Hat Enterprise Linux. Red Hat's Linux distro for businesses, with paid support and each major version looked after for many years. Fedora is where new ideas get tried first, and some of them reach RHEL later. Individuals can use it for free through Red Hat's Developer Subscription.
+
+[Read more: Red Ramble #1](/posts/red-ramble-1-red-hat-history/)
 
 ### Router
 
@@ -283,6 +309,14 @@ The window you type commands into. On KDE it is called Konsole. The terminal sho
 A second check after your password, such as a code from an authenticator app, a text message or a prompt on your phone. The UK's NCSC calls it two-step verification (2SV). Both mean the same thing.
 
 [Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
+
+## U
+
+### Upstream and downstream
+
+Upstream is the original project where the code is written, such as the Linux kernel or KDE Plasma. Downstream is everything built from it, such as the distros that package it. When a fix goes upstream, every distro downstream can pick it up. In the Red Hat family, Fedora is upstream of CentOS Stream, which is upstream of RHEL.
+
+[Read more: Red Ramble #1](/posts/red-ramble-1-red-hat-history/)
 
 ## V
 
