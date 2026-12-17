@@ -9,6 +9,7 @@ showTableOfContents: false
 showWordCount: false
 showComments: false
 showAuthor: false
+showPagination: false
 showHero: true
 heroStyle: "big"
 imagePosition: "center"
@@ -20,7 +21,7 @@ Welcome! When I started learning tech, half the words went over my head and I di
 
 Stuck on a word at any point? The [Glossary](/glossary/) explains the tech words used across the site in plain English.
 
-## Follow a path
+## <span class="px">Follow</span> a path {{< icon "px-road-sign" >}} {#follow-a-path}
 
 Each path follows a mainstream certification from start to finish, so you always know what comes next. You don't need to be sitting the exam to follow along.
 
@@ -28,7 +29,7 @@ Each path follows a mainstream certification from start to finish, so you always
 
 The [CompTIA Network+ series]({{< ref "series/comptia-network+" >}}) covers how networks actually work, one exam objective at a time, from how data gets from A to B to what to do when it doesn't. New paths get added here when their first post goes up.
 
-## Good first reads
+## <span class="px">Good</span> first reads {{< icon "px-bookmark" >}} {#good-first-reads}
 
 Not part of a path, just good places to dip in:
 
@@ -37,14 +38,27 @@ Not part of a path, just good places to dip in:
 - [Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/): which job each one does in keeping your accounts safe, and how not to lock yourself out.
 - [What a VPN Actually Does](/posts/what-a-vpn-actually-does/): what a VPN really does for you, without the marketing.
 
-## Learn alongside
+## <span class="px">Keep</span> exploring {{< icon "px-map" >}} {#keep-exploring}
 
-Where someone else already teaches something well, I'd rather point you to them. The [Resources](/resources/) page collects the best courses, docs and tools I've found.
+A few more places worth knowing about, from looking up a word to seeing what I'm working on right now.
 
-## See what I'm up to
+{{< feature-grid >}}
+{{< feature icon="px-text-start-a" title="Glossary" url="/glossary/" label="Look up a word" headingLevel="h3" >}}
+The tech words used across the site, explained in plain English.
+{{< /feature >}}
+{{< feature icon="tea" title="Resources" url="/resources/" label="Browse resources" headingLevel="h3" >}}
+The best courses, docs and tools I've found, so you can learn alongside.
+{{< /feature >}}
+{{< feature icon="px-message-text" title="Red Ramble" url="/series/red-ramble/" label="Read the rambles" headingLevel="h3" >}}
+Whatever in tech has my attention at the time, red hot and fresh off the press.
+{{< /feature >}}
+{{< feature icon="px-clock" title="Now" url="/now/" label="See what I'm up to" headingLevel="h3" >}}
+What I'm learning and tinkering with at the moment.
+{{< /feature >}}
+{{< /feature-grid >}}
 
-[Red Ramble]({{< ref "series/red-ramble" >}}) is where I ramble about whatever in tech has my attention at the time, and the [Now](/now/) page has what I'm learning and tinkering with at the moment.
+## Stay in touch
 
-Questions, or not sure where to start? I'd like to hear from you.
+Want new posts without checking back? Follow the [RSS feed](/index.xml) in any feed reader. And if you have a question, or you're not sure where to start, I'd like to hear from you.
 
 {{< cta url="mailto:contact@mail.fionnlinux.com" label="Email me" style="outline" >}}

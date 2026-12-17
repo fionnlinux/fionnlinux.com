@@ -373,3 +373,19 @@ html.dark .not-prose.grid div.mt-2.text-sm.leading-6 {
 .thumbnail_card img {
   padding: 0.5rem;
 }
+
+/* Feature cards inside a page's text column (Start Here): two per row on
+   wide screens, as there's less room than on the homepage */
+@media (min-width: 1024px) {
+  .article-content .grid-balance {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .article-content .grid-balance > :last-child {
+    grid-column: auto;
+  }
+
+  .article-content .grid-balance > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
