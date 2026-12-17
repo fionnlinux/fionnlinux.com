@@ -2,7 +2,7 @@
 title: "Why Linux — and Why It Matters More Than You Think"
 date: 2026-05-25T00:00:00-04:00
 draft: false
-description: "Linux has a reputation for being complicated. The reality is more interesting than that."
+description: "Why Linux is worth learning: the small-tools idea behind it, how it already runs almost everywhere, what open source really means, and why I picked Red Hat."
 tags: ["linux", "security", "open-source", "career"]
 series: []
 showTableOfContents: true

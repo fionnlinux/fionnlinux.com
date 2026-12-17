@@ -2,7 +2,7 @@
 title: "The Network Ports Worth Memorising — and Why I Could Never Remember Them as Numbers"
 date: 2026-06-02T00:00:00+01:00
 draft: false
-description: "Ports and protocols are exam staples and a memorisation nightmare. Here is how each one finally stuck for me — by knowing the job it does — and why a security mindset cares which is which."
+description: "The network ports worth knowing, grouped by the job each one does and paired with their secure versions, so they stick without memorising numbers."
 tags: ["networking", "security", "comptia"]
 series: ["CompTIA Network+"]
 series_order: 5
