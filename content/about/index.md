@@ -10,7 +10,7 @@ showWordCount: false
 showHero: true
 heroStyle: "big"
 imagePosition: "center"
-
+showPagination: false
 showComments: false
 ---
 

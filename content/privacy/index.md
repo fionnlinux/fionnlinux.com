@@ -12,6 +12,7 @@ showAuthor: false
 showHero: true
 heroStyle: "big"
 imagePosition: "center"
+showPagination: false
 ---
 
 {{< lead >}}
