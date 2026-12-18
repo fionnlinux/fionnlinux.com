@@ -246,16 +246,6 @@ html.dark .article-content h2 span.icon {
   }
 }
 
-/* Search box: the browser draws its own focus ring in the system accent
-   colour (blue), so draw it in the theme's colour instead, and remove any
-   ring the browser adds as a shadow */
-#search-query:focus,
-#search-query:focus-visible {
-  outline: 2px solid rgb(var(--color-primary-500));
-  outline-offset: -2px;
-  box-shadow: none;
-}
-
 /* Homepage headline on small phones */
 @media (max-width: 639px) {
   h1.landing-rise-1 {
@@ -327,17 +317,9 @@ a.inline-flex.rounded-xl.px-5.py-3[href^="mailto:"] {
   margin: 0 0.5rem 0.5rem 0;
 }
 
-/* Homepage feature cards: 24px icons so they stay sharp. Autumn has no
-   950 shade, so the icon box is set here to stop it showing white */
+/* Homepage feature cards: 24px icons so they stay sharp */
 .not-prose.grid article.group > span.inline-flex {
   font-size: 1.5rem;
-  background-color: rgb(var(--color-primary-200));
-  color: rgb(var(--color-primary-700));
-}
-
-html.dark .not-prose.grid article.group > span.inline-flex {
-  background-color: rgb(var(--color-primary-900));
-  color: rgb(var(--color-primary-400));
 }
 
 /* Feature cards: pin the link to the bottom so they line up */

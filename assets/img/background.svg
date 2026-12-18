@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" shape-rendering="crispEdges" xmlns:c2pa="http://c2pa.org/manifest">
   <defs>
     <style>
-      .cloud-far  { fill: #076e70; }
-      .cloud-mid  { fill: #0a9396; }
-      .cloud-near { fill: #ffbb3b; }
+      .cloud-far  { fill: #5e6fa3; }
+      .cloud-mid  { fill: #689cc5; }
+      .cloud-near { fill: #1f71eb; }
       @media (prefers-color-scheme: light) {
-        .cloud-near { fill: #ee9b00; }
+        .cloud-near { fill: #0092ff; }
       }
     </style>
 
