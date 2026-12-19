@@ -453,3 +453,74 @@ html.dark .px-404 {
   font-size: 1.5em;
   line-height: 0;
 }
+
+/* Post cards: the whole card is a link (Blowfish stretches the title
+   link over it), so light up the border and title on hover */
+.article-link--card {
+  transition: border-color 0.15s ease;
+}
+
+.article-link--card a.not-prose {
+  transition: color 0.15s ease;
+}
+
+.article-link--card:hover {
+  border-color: rgb(var(--color-primary-600));
+}
+
+.article-link--card:hover a.not-prose {
+  color: rgb(var(--color-primary-600));
+}
+
+html.dark .article-link--card:hover {
+  border-color: rgb(var(--color-primary-400));
+}
+
+html.dark .article-link--card:hover a.not-prose {
+  color: rgb(var(--color-primary-400));
+}
+
+/* Feature cards (homepage, Start Here): make the whole card clickable
+   by stretching its link over it, the same way Blowfish's post cards
+   work, and make the hover easier to see. Cards without a link stay
+   as they are */
+.not-prose.grid article.group:has(> a) {
+  position: relative;
+}
+
+.not-prose.grid article.group > a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.not-prose.grid article.group > :is(h2, h3) {
+  transition: color 0.15s ease;
+}
+
+.not-prose.grid article.group:has(> a):hover {
+  border-color: rgb(var(--color-primary-600));
+}
+
+.not-prose.grid article.group:has(> a):hover > :is(h2, h3) {
+  color: rgb(var(--color-primary-600));
+}
+
+.not-prose.grid article.group:has(> a):hover > a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+html.dark .not-prose.grid article.group:has(> a):hover {
+  border-color: rgb(var(--color-primary-400));
+}
+
+html.dark .not-prose.grid article.group:has(> a):hover > :is(h2, h3) {
+  color: rgb(var(--color-primary-400));
+}
+
+/* Blowfish dims the link on hover in dark mode; brighten it instead */
+html.dark .not-prose.grid article.group:has(> a):hover > a {
+  color: rgb(var(--color-primary-300));
+}
