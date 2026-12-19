@@ -442,3 +442,14 @@ html.dark ::selection {
 html.dark .px-404 {
   color: rgb(var(--color-secondary-400));
 }
+
+/* Homepage stats: Press Start 2P draws ∞ as wide as a digit but only
+   half as tall, so it looked smaller. 1.5em = 48px keeps it sharp, and
+   line-height 0 stops the bigger glyph pushing the card's text down.
+   Nudged down one font pixel (6px) to sit level with the digits */
+.px-infinity {
+  position: relative;
+  top: 0.125em;
+  font-size: 1.5em;
+  line-height: 0;
+}
