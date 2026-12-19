@@ -47,18 +47,18 @@ main {
   --color-btn-active-border: rgb(31 35 40 / 15%);
   --color-btn-selected-bg: hsl(220deg 14% 94% / 100%);
 
-  /* Primary button — GitHub blue instead of green */
+  /* Primary button — fionnlinux teal instead of green */
   --color-btn-primary-text: #fff;
-  --color-btn-primary-bg: #0092ff;
+  --color-btn-primary-bg: #0c6b85;
   --color-btn-primary-border: rgb(31 35 40 / 15%);
   --color-btn-primary-shadow: 0 1px 0 rgb(31 35 40 / 10%);
   --color-btn-primary-inset-shadow: inset 0 1px 0 rgb(255 255 255 / 3%);
-  --color-btn-primary-hover-bg: #1f71eb;
+  --color-btn-primary-hover-bg: #0a586e;
   --color-btn-primary-hover-border: rgb(31 35 40 / 15%);
-  --color-btn-primary-selected-bg: #1f71eb;
-  --color-btn-primary-selected-shadow: inset 0 1px 0 rgb(0 45 100 / 20%);
+  --color-btn-primary-selected-bg: #0a586e;
+  --color-btn-primary-selected-shadow: inset 0 1px 0 rgb(10 61 76 / 20%);
   --color-btn-primary-disabled-text: rgb(255 255 255 / 80%);
-  --color-btn-primary-disabled-bg: #5bb3ff;
+  --color-btn-primary-disabled-bg: #80d4e0;
   --color-btn-primary-disabled-border: rgb(31 35 40 / 15%);
 
   --color-action-list-item-default-hover-bg: rgb(208 215 222 / 32%);
@@ -76,10 +76,10 @@ main {
   --color-border-default: #d0d7de;
   --color-border-muted: hsl(210deg 18% 87% / 100%);
   --color-neutral-muted: rgb(175 184 193 / 20%);
-  --color-accent-fg: #0969da;
-  --color-accent-emphasis: #0969da;
-  --color-accent-muted: rgb(84 174 255 / 40%);
-  --color-accent-subtle: #ddf4ff;
+  --color-accent-fg: #0c6b85;
+  --color-accent-emphasis: #0c6b85;
+  --color-accent-muted: rgb(14 138 163 / 40%);
+  --color-accent-subtle: #ecfafc;
   --color-success-fg: #1a7f37;
   --color-attention-fg: #9a6700;
   --color-attention-muted: rgb(212 167 44 / 40%);
@@ -89,7 +89,7 @@ main {
   --color-danger-subtle: #ffebe9;
   --color-primer-shadow-inset: inset 0 1px 0 rgb(208 215 222 / 20%);
   --color-scale-gray-1: #eaeef2;
-  --color-scale-blue-1: #b6e3ff;
+  --color-scale-blue-1: #a9e3eb;
   --color-social-reaction-bg-hover: var(--color-scale-gray-1);
   --color-social-reaction-bg-reacted-hover: var(--color-scale-blue-1);
 }
@@ -143,49 +143,49 @@ main .gsc-loading-image {
     --color-prettylights-syntax-constant-other-reference-link: #a5d6ff;
 
     --color-btn-text: #c9d1d9;
-    --color-btn-bg: #21262d;
+    --color-btn-bg: #1d2f3a;
     --color-btn-border: rgb(240 246 252 / 10%);
     --color-btn-shadow: 0 0 transparent;
     --color-btn-inset-shadow: 0 0 transparent;
-    --color-btn-hover-bg: #30363d;
+    --color-btn-hover-bg: #2a3e4a;
     --color-btn-hover-border: #8b949e;
     --color-btn-active-bg: hsl(212deg 12% 18% / 100%);
     --color-btn-active-border: #6e7681;
-    --color-btn-selected-bg: #161b22;
+    --color-btn-selected-bg: #14222b;
 
-    /* Primary button — GitHub blue instead of green */
+    /* Primary button — fionnlinux teal instead of green */
     --color-btn-primary-text: #fff;
-    --color-btn-primary-bg: #1f71eb;
+    --color-btn-primary-bg: #0a7a94;
     --color-btn-primary-border: rgb(240 246 252 / 10%);
     --color-btn-primary-shadow: 0 0 transparent;
     --color-btn-primary-inset-shadow: 0 0 transparent;
-    --color-btn-primary-hover-bg: #2363d1;
+    --color-btn-primary-hover-bg: #0e8aa3;
     --color-btn-primary-hover-border: rgb(240 246 252 / 10%);
-    --color-btn-primary-selected-bg: #1f71eb;
+    --color-btn-primary-selected-bg: #0e8aa3;
     --color-btn-primary-selected-shadow: 0 0 transparent;
     --color-btn-primary-disabled-text: rgb(255 255 255 / 50%);
-    --color-btn-primary-disabled-bg: rgb(31 113 235 / 60%);
+    --color-btn-primary-disabled-bg: rgb(10 122 148 / 60%);
     --color-btn-primary-disabled-border: rgb(240 246 252 / 10%);
 
     --color-action-list-item-default-hover-bg: rgb(177 186 196 / 12%);
     --color-segmented-control-bg: rgb(110 118 129 / 10%);
-    --color-segmented-control-button-bg: #0d1117;
+    --color-segmented-control-button-bg: #14222b;
     --color-segmented-control-button-selected-border: #6e7681;
 
     --color-fg-default: #e6edf3;
     --color-fg-muted: #7d8590;
     --color-fg-subtle: #6e7681;
-    --color-canvas-default: #0d1117;
-    --color-canvas-overlay: #161b22;
-    --color-canvas-inset: #010409;
-    --color-canvas-subtle: #161b22;
-    --color-border-default: #30363d;
-    --color-border-muted: #21262d;
+    --color-canvas-default: #14222b;
+    --color-canvas-overlay: #1b2b36;
+    --color-canvas-inset: #0c171e;
+    --color-canvas-subtle: #1b2b36;
+    --color-border-default: #334048;
+    --color-border-muted: #22323d;
     --color-neutral-muted: rgb(110 118 129 / 40%);
-    --color-accent-fg: #2f81f7;
-    --color-accent-emphasis: #1f6feb;
-    --color-accent-muted: rgb(56 139 253 / 40%);
-    --color-accent-subtle: rgb(56 139 253 / 10%);
+    --color-accent-fg: #5ec8d8;
+    --color-accent-emphasis: #0e8aa3;
+    --color-accent-muted: rgb(94 200 216 / 40%);
+    --color-accent-subtle: rgb(94 200 216 / 10%);
     --color-success-fg: #3fb950;
     --color-attention-fg: #d29922;
     --color-attention-muted: rgb(187 128 9 / 40%);
@@ -194,8 +194,8 @@ main .gsc-loading-image {
     --color-danger-muted: rgb(248 81 73 / 40%);
     --color-danger-subtle: rgb(248 81 73 / 10%);
     --color-primer-shadow-inset: 0 0 transparent;
-    --color-scale-gray-7: #21262d;
-    --color-scale-blue-8: #0c2d6b;
+    --color-scale-gray-7: #22323d;
+    --color-scale-blue-8: #0b5a6f;
     --color-social-reaction-bg-hover: var(--color-scale-gray-7);
     --color-social-reaction-bg-reacted-hover: var(--color-scale-blue-8);
   }

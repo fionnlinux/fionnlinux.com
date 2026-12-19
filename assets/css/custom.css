@@ -54,15 +54,20 @@ span.text-base.font-medium {
   }
 }
 
-/* Pixel crown above the homepage tagline. 3rem = 48px, so it stays sharp */
+/* Pixel crown above the homepage tagline. 3rem = 48px, so it stays sharp.
+   Coral like the logo, so it stands out from the teal tagline */
 .px-crown {
   display: block;
   width: 3rem;
   height: 3rem;
   margin: 0 auto 0.75rem;
-  background-color: currentColor;
+  background-color: rgb(var(--color-secondary-500));
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M3 3h2v12H3zm16 0h2v12h-2zm-8 0h2v2h-2zM9 5h2v2H9zM5 5h2v2H5zM3 3h2v2H3zm4 4h2v2H7zm6-2h2v2h-2zm2 2h2v2h-2zm2-2h2v2h-2zM5 15h14v2H5zm-2 4h18v2H3z'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M3 3h2v12H3zm16 0h2v12h-2zm-8 0h2v2h-2zM9 5h2v2H9zM5 5h2v2H5zM3 3h2v2H3zm4 4h2v2H7zm6-2h2v2h-2zm2 2h2v2h-2zm2-2h2v2h-2zM5 15h14v2H5zm-2 4h18v2H3z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+html.dark .px-crown {
+  background-color: rgb(var(--color-secondary-400));
 }
 
 /* Page and post titles */
@@ -346,12 +351,18 @@ a.inline-flex.rounded-xl.px-5.py-3[href^="mailto:"] {
   }
 }
 
-/* Homepage stat numbers in pixel. 2rem = 32px, so they stay sharp */
+/* Homepage stat numbers in pixel. 2rem = 32px, so they stay sharp.
+   Coral like the logo and crown */
 .not-prose.grid p.text-4xl.font-black {
   font-family: "Press Start 2P", monospace;
   font-size: 2rem;
   font-weight: 400;
   line-height: 1.5;
+  color: rgb(var(--color-secondary-600));
+}
+
+html.dark .not-prose.grid p.text-4xl.font-black {
+  color: rgb(var(--color-secondary-400));
 }
 
 /* Homepage stat and feature text: a bit bigger, brighter in dark mode */
@@ -388,4 +399,46 @@ html.dark .not-prose.grid div.mt-2.text-sm.leading-6 {
   .article-content .grid-balance > :last-child:nth-child(odd) {
     grid-column: 1 / -1;
   }
+}
+
+/* Search box: draw the focus ring in the theme colour, not the browser's
+   own accent colour, and remove any ring the browser adds as a shadow */
+#search-query:focus,
+#search-query:focus-visible {
+  outline: 2px solid rgb(var(--color-primary-500));
+  outline-offset: -2px;
+  box-shadow: none;
+}
+
+/* Feature card icon boxes: the theme asks for a 950 shade in dark mode,
+   which the scheme doesn't have, so set the dark box here */
+html.dark .inline-flex.rounded-xl.bg-primary-100.p-3 {
+  background-color: rgb(var(--color-primary-900));
+  color: rgb(var(--color-primary-300));
+}
+
+/* Selected text: soft coral instead of the browser's blue */
+::selection {
+  background-color: rgb(var(--color-secondary-200));
+  color: rgb(var(--color-neutral-800));
+}
+
+html.dark ::selection {
+  background-color: rgba(var(--color-secondary-400), 0.35);
+  color: rgb(var(--color-neutral-50));
+}
+
+/* 404 page number: pixel font in coral, like the homepage stats.
+   3rem = 48px, so it stays sharp */
+.px-404 {
+  font-family: "Press Start 2P", monospace;
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1;
+  margin-bottom: 1.5rem;
+  color: rgb(var(--color-secondary-600));
+}
+
+html.dark .px-404 {
+  color: rgb(var(--color-secondary-400));
 }

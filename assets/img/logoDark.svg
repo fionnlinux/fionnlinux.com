@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" width="96" height="64" shape-rendering="crispEdges">
-  <g fill="#1f71eb">
+  <g fill="#fb923c">
     <rect x="32" y="8"  width="8" height="8"/>
     <rect x="40" y="8"  width="8" height="8"/>
     <rect x="56" y="8"  width="8" height="8"/>
@@ -32,7 +32,7 @@
     <rect x="56" y="40" width="8" height="8"/>
     <rect x="64" y="40" width="8" height="8"/>
   </g>
-  <g fill="#0d1117">
+  <g fill="#14222b">
     <rect x="32" y="32" width="8" height="8"/>
     <rect x="40" y="32" width="8" height="4"/>
   </g>
