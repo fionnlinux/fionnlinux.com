@@ -1,4 +1,4 @@
-/* Fonts: Press Start 2P and Roboto Mono, both self-hosted in static/fonts */
+/* Self-hosted fonts (static/fonts) */
 
 @font-face {
   font-family: "Roboto Mono";
@@ -16,7 +16,7 @@
   font-display: swap;
 }
 
-/* Body text and code in Roboto Mono */
+/* Body text and code */
 body,
 code,
 kbd,
@@ -25,13 +25,13 @@ samp {
   font-family: "Roboto Mono", ui-monospace, monospace;
 }
 
-/* Pixel chevron icons for the TOC and series dropdowns */
+/* Pixel chevrons for the TOC and series dropdowns */
 :root {
   --pixel-chevron-right: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M20 22H4v-2h16v2ZM4 20H2V4h2v16Zm18 0h-2V4h2v16Zm-11-3H9v-2h2v2Zm2-2h-2v-2h2v2Zm2-2h-2v-2h2v2Zm-2-2h-2V9h2v2Zm-2-2H9V7h2v2Zm9-5H4V2h16v2Z'/%3E%3C/svg%3E");
   --pixel-chevron-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M20 22H4v-2h16v2ZM4 20H2V4h2v16Zm18 0h-2V4h2v16Zm-9-5h-2v-2h2v2Zm-2-2H9v-2h2v2Zm4 0h-2v-2h2v2Zm-6-2H7V9h2v2Zm8-2v2h-2V9h2Zm3-5H4V2h16v2Z'/%3E%3C/svg%3E");
 }
 
-/* Wordmark */
+/* Header wordmark */
 a.text-base.font-medium,
 span.text-base.font-medium {
   font-family: 'Press Start 2P', monospace;
@@ -46,7 +46,7 @@ span.text-base.font-medium {
   line-height: 1.8;
 }
 
-/* Tighter tagline spacing on phones */
+/* Homepage tagline on phones */
 @media (max-width: 639px) {
   .landing-rise.mb-5 {
     letter-spacing: 0.1em;
@@ -54,8 +54,7 @@ span.text-base.font-medium {
   }
 }
 
-/* Pixel crown above the homepage tagline. 3rem = 48px, so it stays sharp.
-   Coral like the logo, so it stands out from the teal tagline */
+/* Crown above the homepage tagline (48px keeps it sharp) */
 .px-crown {
   display: block;
   width: 3rem;
@@ -78,7 +77,7 @@ h1.mt-5.text-4xl.font-extrabold {
   line-height: 2;
 }
 
-/* Smaller titles on phones */
+/* Page and post titles on phones */
 @media (max-width: 768px) {
   h1.mt-0.text-4xl.font-extrabold,
   h1.mt-5.text-4xl.font-extrabold {
@@ -87,9 +86,7 @@ h1.mt-5.text-4xl.font-extrabold {
   }
 }
 
-/* Pixel word in page headings, in coral like every pixel touch.
-   Weight 400 stops a blurry fake bold, top drops it onto the same
-   line as the rest of the heading */
+/* Pixel word in page headings */
 .px {
   font-family: "Press Start 2P", monospace;
   font-size: 1em;
@@ -103,12 +100,12 @@ html.dark .px {
   color: rgb(var(--color-secondary-400));
 }
 
-/* Underline links on hover */
+/* Link hover */
 a:hover {
   text-decoration: underline;
 }
 
-/* TOC links: thicker blue underline on hover */
+/* TOC link hover */
 #TableOfContents ul li a:hover {
   text-decoration: underline;
   text-decoration-color: rgb(var(--color-primary-300));
@@ -116,12 +113,12 @@ a:hover {
   text-decoration-thickness: 3px;
 }
 
-/* Don't crop post thumbnails */
+/* Post thumbnails */
 .thumbnail img {
   object-fit: contain !important;
 }
 
-/* Hero images: fixed height on desktop, full width on phones */
+/* Page hero images: fixed height on desktop, full width on phones */
 @media (min-width: 769px) {
   main#main-content figure img.single_hero_round {
     width: 100%;
@@ -146,8 +143,7 @@ a:hover {
   }
 }
 
-/* Swap the browser's dropdown triangle for the pixel chevrons:
-   right when closed, down when open */
+/* Dropdown markers: pixel chevrons instead of the browser's triangle */
 details.toc-inside summary,
 details.toc-right summary,
 details.mt-2.mb-5 summary {
@@ -187,7 +183,7 @@ div.main-menu span.icon svg {
   height: 1.7em;
 }
 
-/* Icons in page headings, in coral like the pixel words, centred on the text */
+/* Icons in page headings */
 .article-content h2 span.icon {
   vertical-align: middle;
   position: relative;
@@ -206,11 +202,10 @@ html.dark .article-content h2 span.icon {
   height: 100%;
 }
 
-/* Phones: size the header from the screen width (vw) instead of rem/em.
-   Android's font and display size settings scale rem/em, which broke the
-   header. The max in each clamp is the normal size. */
+/* Header on phones: sized in vw so Android font scaling can't break it.
+   The max in each clamp() is the normal size. */
 @media (max-width: 767px) {
-  /* Stop the theme squashing the wordmark down to "fio…" */
+  /* Wordmark: no truncating */
   div.main-menu > a.text-base.font-medium.truncate {
     font-size: clamp(8px, 3vw, 12px);
     flex-shrink: 0;
@@ -219,21 +214,20 @@ html.dark .article-content h2 span.icon {
     white-space: nowrap;
   }
 
-  /* Logo (inline SVG or img) */
+  /* Logo */
   div.main-menu span.logo svg,
   div.main-menu img.logo {
     height: clamp(22px, 7vw, 32px);
     width: auto;
   }
 
-  /* Theme toggle, search and menu icons */
+  /* Theme, search and menu icons */
   div.main-menu span.icon svg {
     width: clamp(20px, 6.8vw, 28px);
     height: clamp(20px, 6.8vw, 28px);
   }
 
-  /* Dropdown menu: solid background, lined up with the header's edges,
-     and text sized like the header */
+  /* Dropdown menu */
   #mobile-menu-dialog.mobile-menu-style-dropdown {
     background-color: rgb(var(--color-neutral-50));
     inset-inline-end: calc(-1rem - 1px);
@@ -252,14 +246,14 @@ html.dark .article-content h2 span.icon {
   }
 }
 
-/* Homepage headline on small phones */
+/* Homepage headline on phones */
 @media (max-width: 639px) {
   h1.landing-rise-1 {
     font-size: clamp(28px, 9vw, 48px);
   }
 }
 
-/* button shortcode: line the icon up with the text */
+/* button shortcode: icon alignment */
 .article-content a.bg-primary-600,
 .article-content a.bg-primary-800 {
   display: inline-flex !important;
@@ -275,14 +269,13 @@ html.dark .article-content h2 span.icon {
   image-rendering: pixelated;
 }
 
-/* cta buttons: keep the chevron at normal size */
+/* cta buttons: chevron size */
 .article-content a.bg-primary-600.rounded-xl svg {
   width: 1em;
   height: 1em;
 }
 
-/* cta buttons: pixel icon before the label, picked by where the link goes.
-   1.5rem = 24px, so the icon stays sharp. */
+/* cta buttons: icon before the label, chosen by link target (24px) */
 a.inline-flex.rounded-xl.px-5.py-3::before {
   content: "";
   flex-shrink: 0;
@@ -318,17 +311,17 @@ a.inline-flex.rounded-xl.px-5.py-3[href^="mailto:"] {
   --btn-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M6 8h2v2H6zm2 2h2v2H8zm10-2h-2v2h2zm-2 2h-2v2h2zm-6 2h4v2h-4zM2 6h2v12H2zm18 0h2v12h-2zM4 4h16v2H4zm0 14h16v2H4z'/%3E%3C/svg%3E");
 }
 
-/* Gap between side-by-side buttons */
+/* Spacing between buttons in a row */
 .article-content p > a.inline-flex.rounded-xl {
   margin: 0 0.5rem 0.5rem 0;
 }
 
-/* Homepage feature cards: 24px icons so they stay sharp */
+/* Feature card icons (24px) */
 .not-prose.grid article.group > span.inline-flex {
   font-size: 1.5rem;
 }
 
-/* Feature cards: pin the link to the bottom so they line up */
+/* Feature cards: link pinned to the bottom */
 .not-prose.grid article.group {
   display: flex;
   flex-direction: column;
@@ -344,7 +337,7 @@ a.inline-flex.rounded-xl.px-5.py-3[href^="mailto:"] {
   padding-top: 1.25rem;
 }
 
-/* Centre card content from tablet width up, left-aligned on phones */
+/* Feature cards: centred from tablet width up */
 @media (min-width: 640px) {
   .not-prose.grid article.group > span.inline-flex,
   .not-prose.grid article.group > a {
@@ -352,8 +345,7 @@ a.inline-flex.rounded-xl.px-5.py-3[href^="mailto:"] {
   }
 }
 
-/* Homepage stat numbers in pixel. 2rem = 32px, so they stay sharp.
-   Coral like the logo and crown */
+/* Homepage stat numbers (32px) */
 .not-prose.grid p.text-4xl.font-black {
   font-family: "Press Start 2P", monospace;
   font-size: 2rem;
@@ -366,7 +358,7 @@ html.dark .not-prose.grid p.text-4xl.font-black {
   color: rgb(var(--color-secondary-400));
 }
 
-/* Homepage stat and feature text: a bit bigger, brighter in dark mode */
+/* Stat and feature card text */
 .not-prose.grid div.mt-2.text-sm.leading-6 {
   font-size: 0.9375rem;
 }
@@ -375,19 +367,18 @@ html.dark .not-prose.grid div.mt-2.text-sm.leading-6 {
   color: rgb(var(--color-neutral-300));
 }
 
-/* Post card titles: a bit smaller so long titles don't wrap so much */
+/* Post card titles */
 .article-link--card header a {
   font-size: 1rem;
   line-height: 1.5;
 }
 
-/* Padding around card thumbnails */
+/* Post card thumbnails */
 .thumbnail_card img {
   padding: 0.5rem;
 }
 
-/* Feature cards inside a page's text column (Start Here): two per row on
-   wide screens, as there's less room than on the homepage */
+/* Feature cards inside a page: two per row on wide screens */
 @media (min-width: 1024px) {
   .article-content .grid-balance {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -402,8 +393,7 @@ html.dark .not-prose.grid div.mt-2.text-sm.leading-6 {
   }
 }
 
-/* Search box: draw the focus ring in the theme colour, not the browser's
-   own accent colour, and remove any ring the browser adds as a shadow */
+/* Search box focus ring */
 #search-query:focus,
 #search-query:focus-visible {
   outline: 2px solid rgb(var(--color-primary-500));
@@ -411,14 +401,13 @@ html.dark .not-prose.grid div.mt-2.text-sm.leading-6 {
   box-shadow: none;
 }
 
-/* Feature card icon boxes: the theme asks for a 950 shade in dark mode,
-   which the scheme doesn't have, so set the dark box here */
+/* Feature card icon boxes in dark mode (the scheme has no 950 shade) */
 html.dark .inline-flex.rounded-xl.bg-primary-100.p-3 {
   background-color: rgb(var(--color-primary-900));
   color: rgb(var(--color-primary-300));
 }
 
-/* Selected text: soft coral instead of the browser's blue */
+/* Text selection */
 ::selection {
   background-color: rgb(var(--color-secondary-200));
   color: rgb(var(--color-neutral-800));
@@ -429,8 +418,7 @@ html.dark ::selection {
   color: rgb(var(--color-neutral-50));
 }
 
-/* 404 page number: pixel font in coral, like the homepage stats.
-   3rem = 48px, so it stays sharp */
+/* 404 page number (48px) */
 .px-404 {
   font-family: "Press Start 2P", monospace;
   font-size: 3rem;
@@ -444,10 +432,7 @@ html.dark .px-404 {
   color: rgb(var(--color-secondary-400));
 }
 
-/* Homepage stats: Press Start 2P draws ∞ as wide as a digit but only
-   half as tall, so it looked smaller. 1.5em = 48px keeps it sharp, and
-   line-height 0 stops the bigger glyph pushing the card's text down.
-   Nudged down one font pixel (6px) to sit level with the digits */
+/* Infinity stat: larger to match the digits */
 .px-infinity {
   position: relative;
   top: 0.125em;
@@ -455,8 +440,7 @@ html.dark .px-404 {
   line-height: 0;
 }
 
-/* Post cards: the whole card is a link (Blowfish stretches the title
-   link over it), so light up the border and title on hover */
+/* Post card hover */
 .article-link--card {
   transition: border-color 0.15s ease;
 }
@@ -481,10 +465,7 @@ html.dark .article-link--card:hover a.not-prose {
   color: rgb(var(--color-primary-400));
 }
 
-/* Feature cards (homepage, Start Here): make the whole card clickable
-   by stretching its link over it, the same way Blowfish's post cards
-   work, and make the hover easier to see. Cards without a link stay
-   as they are */
+/* Feature cards: whole card clickable, with hover */
 .not-prose.grid article.group:has(> a) {
   position: relative;
 }
@@ -521,7 +502,7 @@ html.dark .not-prose.grid article.group:has(> a):hover > :is(h2, h3) {
   color: rgb(var(--color-primary-400));
 }
 
-/* Blowfish dims the link on hover in dark mode; brighten it instead */
+/* Feature card link hover in dark mode */
 html.dark .not-prose.grid article.group:has(> a):hover > a {
   color: rgb(var(--color-primary-300));
 }
