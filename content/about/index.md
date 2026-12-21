@@ -36,6 +36,8 @@ Most of it is built around series that follow mainstream certifications. Certs a
 
 It's all written as I learn it, so expect a learner's eye rather than an expert's. Where someone else already teaches something well, I point you to them.
 
+The crown is a nod to the site's motto: one kernel to rule them all.
+
 ## How to Find Your Way Around
 
 - **New here?** The [Start Here](/start-here/) page is the best place to begin.
