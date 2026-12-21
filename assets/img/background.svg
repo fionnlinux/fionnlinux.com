@@ -1,147 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" shape-rendering="crispEdges" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" shape-rendering="crispEdges">
   <defs>
     <style>
-      .cloud-far  { fill: #4a5b65; }
-      .cloud-mid  { fill: #627580; }
-      .cloud-near { fill: #0e8aa3; }
+      .drop { animation: fall 10s steps(100) infinite; }
+      @keyframes fall { from { transform: translateY(0); } to { transform: translateY(600px); } }
+      .far-t   { fill: #22343f; }
+      .far-h   { fill: #33464f; }
+      .near-t  { fill: #0b5a6f; }
+      .near-h  { fill: #5ec8d8; }
+      .coral-t { fill: #c2410c; }
+      .coral-h { fill: #fb923c; }
       @media (prefers-color-scheme: light) {
-        .cloud-near { fill: #80d4e0; }
+        .far-t   { fill: #e3eaee; }
+        .far-h   { fill: #cbd5dc; }
+        .near-t  { fill: #a9e3eb; }
+        .near-h  { fill: #5ec8d8; }
+        .coral-t { fill: #fdba74; }
+        .coral-h { fill: #f97316; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .drop { animation: none; }
       }
     </style>
-
-    <!-- Pixelarticons "cloud" (MIT), 24px grid scaled to 66px -->
-    <g id="mini-cloud" transform="scale(2.75)">
-      <path d="M22 10h-4v2h4v-2Zm2 2h-2v6h2v-6Zm-2 6H2v2h20v-2ZM2 12H0v6h2v-6Zm2-2H2v2h2v-2Zm4-2H4v2h4V8Zm8-4h-6v2h6V4Zm-6 2H8v2h2V6Zm0 4H8v2h2v-2Zm8-4h-2v2h2V6Z"/>
-      <path d="M20 8h-2v4h2V8Zm-2 4h-2v2h2v-2Z"/>
-    </g>
-
-    <!-- One pattern, three layers, each cloud tiled 3x3 like Blowfish's rain.
-         Translate exactly one tile (-520 520) => seamless, no seam, even density. -->
-    <pattern id="clouds" x="0" y="0" width="520" height="520" patternUnits="userSpaceOnUse">
-      <g class="cloud-far" opacity="0.5">
-        <use href="#mini-cloud" transform="translate(-440 -430) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(-440 90) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(-440 610) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(80 -430) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(80 90) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(80 610) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(600 -430) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(600 90) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(600 610) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(-190 -340) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(-190 180) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(-190 700) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(330 -340) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(330 180) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(330 700) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(850 -340) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(850 180) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(850 700) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(-340 -160) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(-340 360) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(-340 880) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(180 -160) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(180 360) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(180 880) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(700 -160) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(700 360) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(700 880) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(-100 -80) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(-100 440) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(-100 960) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(420 -80) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(420 440) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(420 960) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(940 -80) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(940 440) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(940 960) scale(0.55)"/>
-        <use href="#mini-cloud" transform="translate(-260 -270) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(-260 250) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(-260 770) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(260 -270) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(260 250) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(260 770) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(780 -270) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(780 250) scale(0.6)"/>
-        <use href="#mini-cloud" transform="translate(780 770) scale(0.6)"/>
-        <animateTransform attributeName="transform" type="translate"
-          values="0 0; -520 520" keyTimes="0;1" dur="30s"
-          repeatCount="indefinite" calcMode="linear"/>
-      </g>
-      <g class="cloud-mid" opacity="0.7">
-        <use href="#mini-cloud" transform="translate(-320 -460) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(-320 60) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(-320 580) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(200 -460) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(200 60) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(200 580) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(720 -460) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(720 60) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(720 580) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(-90 -260) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(-90 260) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(-90 780) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(430 -260) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(430 260) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(430 780) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(950 -260) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(950 260) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(950 780) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(-460 -220) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(-460 300) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(-460 820) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(60 -220) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(60 300) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(60 820) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(580 -220) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(580 300) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(580 820) scale(0.75)"/>
-        <use href="#mini-cloud" transform="translate(-210 -70) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(-210 450) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(-210 970) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(310 -70) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(310 450) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(310 970) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(830 -70) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(830 450) scale(0.7)"/>
-        <use href="#mini-cloud" transform="translate(830 970) scale(0.7)"/>
-        <animateTransform attributeName="transform" type="translate"
-          values="0 0; -520 520" keyTimes="0;1" dur="20s"
-          repeatCount="indefinite" calcMode="linear"/>
-      </g>
-      <g class="cloud-near" opacity="0.9">
-        <use href="#mini-cloud" transform="translate(-380 -370) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(-380 150) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(-380 670) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(140 -370) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(140 150) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(140 670) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(660 -370) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(660 150) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(660 670) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(-130 -410) scale(0.9)"/>
-        <use href="#mini-cloud" transform="translate(-130 110) scale(0.9)"/>
-        <use href="#mini-cloud" transform="translate(-130 630) scale(0.9)"/>
-        <use href="#mini-cloud" transform="translate(390 -410) scale(0.9)"/>
-        <use href="#mini-cloud" transform="translate(390 110) scale(0.9)"/>
-        <use href="#mini-cloud" transform="translate(390 630) scale(0.9)"/>
-        <use href="#mini-cloud" transform="translate(910 -410) scale(0.9)"/>
-        <use href="#mini-cloud" transform="translate(910 110) scale(0.9)"/>
-        <use href="#mini-cloud" transform="translate(910 630) scale(0.9)"/>
-        <use href="#mini-cloud" transform="translate(-270 -130) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(-270 390) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(-270 910) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(250 -130) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(250 390) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(250 910) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(770 -130) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(770 390) scale(0.95)"/>
-        <use href="#mini-cloud" transform="translate(770 910) scale(0.95)"/>
-        <animateTransform attributeName="transform" type="translate"
-          values="0 0; -520 520" keyTimes="0;1" dur="13s"
-          repeatCount="indefinite" calcMode="linear"/>
-      </g>
-    </pattern>
 
     <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0"    stop-color="white" stop-opacity="0"/>
@@ -154,5 +33,268 @@
     </mask>
   </defs>
 
-  <rect x="0" y="0" width="800" height="600" fill="url(#clouds)" mask="url(#edge-fade)"/>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowNWI5OGI4Yi01YmVjLTQzNjYtODI2Ny1jYjcwYTQyYzJkNTMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNw2df+mgOSylq/jFmLKKZYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmYWZjNzE1My00NzRmLTQ1NjUtODEyNy0yYTJlNTM1Y2NkYWJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNouXawDMeP1duYAbpG3rTtygAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggQapz3nmXJEr47HYMEwAFXSlLUkhw6B8sQRMaOCsuJrmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLfRgO5K5a5UxvwI0lwi2EoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBK3L/SHU5TCAZs715jCSMRlAR318tPdlXDW1IjUlpE5ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSllZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA1Yjk4YjhiLTViZWMtNDM2Ni04MjY3LWNiNzBhNDJjMmQ1My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjM1YjQwYTIzLTRjZjYtNDdlYy04NjA4LWE3MTY4MGRmZDIxN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBBqnPeeZckSvjsdgwTAAVdKUtSSHDoHyxBExo4Ky4muaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg+Ms+q9j4IMNF39Zr4SI4XK65WvgHg/QCJwzWBCzm5lGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggaZZyQ9M8RN7mc85WlUx0+JNMb7vDCg3bjTJXaXsBMUh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJ2TzslwOqVHiePQL7oX51nd+bHernGO1JFXYIX2/XvbcrMJuqiVhBCIdf3DmK6mJ1upJFVI31lSKwUEW0xIRiY=</c2pa:manifest></metadata></svg>
+  <!-- Pixel rain in three layers, each split into groups that fall at slightly different speeds.
+       Drops move one pixel at a time and are drawn twice, one height apart, so the loop is seamless -->
+  <g mask="url(#edge-fade)">
+    <g id="far">
+      <g class="drop" style="animation-duration: 20s">
+        <rect class="far-t" x="54" y="522" width="6" height="6"/>
+        <rect class="far-h" x="54" y="528" width="6" height="6"/>
+        <rect class="far-t" x="54" y="-78" width="6" height="6"/>
+        <rect class="far-h" x="54" y="-72" width="6" height="6"/>
+        <rect class="far-t" x="78" y="336" width="6" height="12"/>
+        <rect class="far-h" x="78" y="348" width="6" height="6"/>
+        <rect class="far-t" x="78" y="-264" width="6" height="12"/>
+        <rect class="far-h" x="78" y="-252" width="6" height="6"/>
+        <rect class="far-t" x="192" y="516" width="6" height="6"/>
+        <rect class="far-h" x="192" y="522" width="6" height="6"/>
+        <rect class="far-t" x="192" y="-84" width="6" height="6"/>
+        <rect class="far-h" x="192" y="-78" width="6" height="6"/>
+        <rect class="far-t" x="216" y="228" width="6" height="6"/>
+        <rect class="far-h" x="216" y="234" width="6" height="6"/>
+        <rect class="far-t" x="216" y="-372" width="6" height="6"/>
+        <rect class="far-h" x="216" y="-366" width="6" height="6"/>
+        <rect class="far-t" x="288" y="234" width="6" height="12"/>
+        <rect class="far-h" x="288" y="246" width="6" height="6"/>
+        <rect class="far-t" x="288" y="-366" width="6" height="12"/>
+        <rect class="far-h" x="288" y="-354" width="6" height="6"/>
+        <rect class="far-t" x="372" y="36" width="6" height="12"/>
+        <rect class="far-h" x="372" y="48" width="6" height="6"/>
+        <rect class="far-t" x="372" y="-564" width="6" height="12"/>
+        <rect class="far-h" x="372" y="-552" width="6" height="6"/>
+        <rect class="far-t" x="456" y="210" width="6" height="12"/>
+        <rect class="far-h" x="456" y="222" width="6" height="6"/>
+        <rect class="far-t" x="456" y="-390" width="6" height="12"/>
+        <rect class="far-h" x="456" y="-378" width="6" height="6"/>
+        <rect class="far-t" x="510" y="426" width="6" height="6"/>
+        <rect class="far-h" x="510" y="432" width="6" height="6"/>
+        <rect class="far-t" x="510" y="-174" width="6" height="6"/>
+        <rect class="far-h" x="510" y="-168" width="6" height="6"/>
+        <rect class="far-t" x="576" y="90" width="6" height="6"/>
+        <rect class="far-h" x="576" y="96" width="6" height="6"/>
+        <rect class="far-t" x="576" y="-510" width="6" height="6"/>
+        <rect class="far-h" x="576" y="-504" width="6" height="6"/>
+        <rect class="far-t" x="606" y="240" width="6" height="6"/>
+        <rect class="far-h" x="606" y="246" width="6" height="6"/>
+        <rect class="far-t" x="606" y="-360" width="6" height="6"/>
+        <rect class="far-h" x="606" y="-354" width="6" height="6"/>
+        <rect class="far-t" x="720" y="162" width="6" height="6"/>
+        <rect class="far-h" x="720" y="168" width="6" height="6"/>
+        <rect class="far-t" x="720" y="-438" width="6" height="6"/>
+        <rect class="far-h" x="720" y="-432" width="6" height="6"/>
+        <rect class="far-t" x="780" y="570" width="6" height="6"/>
+        <rect class="far-h" x="780" y="576" width="6" height="6"/>
+        <rect class="far-t" x="780" y="-30" width="6" height="6"/>
+        <rect class="far-h" x="780" y="-24" width="6" height="6"/>
+      </g>
+      <g class="drop" style="animation-duration: 22s">
+        <rect class="far-t" x="30" y="522" width="6" height="6"/>
+        <rect class="far-h" x="30" y="528" width="6" height="6"/>
+        <rect class="far-t" x="30" y="-78" width="6" height="6"/>
+        <rect class="far-h" x="30" y="-72" width="6" height="6"/>
+        <rect class="far-t" x="126" y="24" width="6" height="6"/>
+        <rect class="far-h" x="126" y="30" width="6" height="6"/>
+        <rect class="far-t" x="126" y="-576" width="6" height="6"/>
+        <rect class="far-h" x="126" y="-570" width="6" height="6"/>
+        <rect class="far-t" x="162" y="480" width="6" height="6"/>
+        <rect class="far-h" x="162" y="486" width="6" height="6"/>
+        <rect class="far-t" x="162" y="-120" width="6" height="6"/>
+        <rect class="far-h" x="162" y="-114" width="6" height="6"/>
+        <rect class="far-t" x="246" y="48" width="6" height="6"/>
+        <rect class="far-h" x="246" y="54" width="6" height="6"/>
+        <rect class="far-t" x="246" y="-552" width="6" height="6"/>
+        <rect class="far-h" x="246" y="-546" width="6" height="6"/>
+        <rect class="far-t" x="264" y="66" width="6" height="6"/>
+        <rect class="far-h" x="264" y="72" width="6" height="6"/>
+        <rect class="far-t" x="264" y="-534" width="6" height="6"/>
+        <rect class="far-h" x="264" y="-528" width="6" height="6"/>
+        <rect class="far-t" x="360" y="240" width="6" height="6"/>
+        <rect class="far-h" x="360" y="246" width="6" height="6"/>
+        <rect class="far-t" x="360" y="-360" width="6" height="6"/>
+        <rect class="far-h" x="360" y="-354" width="6" height="6"/>
+        <rect class="far-t" x="444" y="42" width="6" height="6"/>
+        <rect class="far-h" x="444" y="48" width="6" height="6"/>
+        <rect class="far-t" x="444" y="-558" width="6" height="6"/>
+        <rect class="far-h" x="444" y="-552" width="6" height="6"/>
+        <rect class="far-t" x="522" y="210" width="6" height="12"/>
+        <rect class="far-h" x="522" y="222" width="6" height="6"/>
+        <rect class="far-t" x="522" y="-390" width="6" height="12"/>
+        <rect class="far-h" x="522" y="-378" width="6" height="6"/>
+        <rect class="far-t" x="552" y="150" width="6" height="6"/>
+        <rect class="far-h" x="552" y="156" width="6" height="6"/>
+        <rect class="far-t" x="552" y="-450" width="6" height="6"/>
+        <rect class="far-h" x="552" y="-444" width="6" height="6"/>
+        <rect class="far-t" x="642" y="516" width="6" height="6"/>
+        <rect class="far-h" x="642" y="522" width="6" height="6"/>
+        <rect class="far-t" x="642" y="-84" width="6" height="6"/>
+        <rect class="far-h" x="642" y="-78" width="6" height="6"/>
+        <rect class="far-t" x="696" y="348" width="6" height="12"/>
+        <rect class="far-h" x="696" y="360" width="6" height="6"/>
+        <rect class="far-t" x="696" y="-252" width="6" height="12"/>
+        <rect class="far-h" x="696" y="-240" width="6" height="6"/>
+        <rect class="far-t" x="762" y="270" width="6" height="12"/>
+        <rect class="far-h" x="762" y="282" width="6" height="6"/>
+        <rect class="far-t" x="762" y="-330" width="6" height="12"/>
+        <rect class="far-h" x="762" y="-318" width="6" height="6"/>
+      </g>
+      <g class="drop" style="animation-duration: 24s">
+        <rect class="far-t" x="42" y="378" width="6" height="6"/>
+        <rect class="far-h" x="42" y="384" width="6" height="6"/>
+        <rect class="far-t" x="42" y="-222" width="6" height="6"/>
+        <rect class="far-h" x="42" y="-216" width="6" height="6"/>
+        <rect class="far-t" x="150" y="24" width="6" height="12"/>
+        <rect class="far-h" x="150" y="36" width="6" height="6"/>
+        <rect class="far-t" x="150" y="-576" width="6" height="12"/>
+        <rect class="far-h" x="150" y="-564" width="6" height="6"/>
+        <rect class="far-t" x="180" y="462" width="6" height="6"/>
+        <rect class="far-h" x="180" y="468" width="6" height="6"/>
+        <rect class="far-t" x="180" y="-138" width="6" height="6"/>
+        <rect class="far-h" x="180" y="-132" width="6" height="6"/>
+        <rect class="far-t" x="276" y="354" width="6" height="6"/>
+        <rect class="far-h" x="276" y="360" width="6" height="6"/>
+        <rect class="far-t" x="276" y="-246" width="6" height="6"/>
+        <rect class="far-h" x="276" y="-240" width="6" height="6"/>
+        <rect class="far-t" x="324" y="324" width="6" height="6"/>
+        <rect class="far-h" x="324" y="330" width="6" height="6"/>
+        <rect class="far-t" x="324" y="-276" width="6" height="6"/>
+        <rect class="far-h" x="324" y="-270" width="6" height="6"/>
+        <rect class="far-t" x="396" y="198" width="6" height="12"/>
+        <rect class="far-h" x="396" y="210" width="6" height="6"/>
+        <rect class="far-t" x="396" y="-402" width="6" height="12"/>
+        <rect class="far-h" x="396" y="-390" width="6" height="6"/>
+        <rect class="far-t" x="480" y="474" width="6" height="12"/>
+        <rect class="far-h" x="480" y="486" width="6" height="6"/>
+        <rect class="far-t" x="480" y="-126" width="6" height="12"/>
+        <rect class="far-h" x="480" y="-114" width="6" height="6"/>
+        <rect class="far-t" x="618" y="294" width="6" height="12"/>
+        <rect class="far-h" x="618" y="306" width="6" height="6"/>
+        <rect class="far-t" x="618" y="-306" width="6" height="12"/>
+        <rect class="far-h" x="618" y="-294" width="6" height="6"/>
+        <rect class="far-t" x="654" y="582" width="6" height="6"/>
+        <rect class="far-h" x="654" y="588" width="6" height="6"/>
+        <rect class="far-t" x="654" y="-18" width="6" height="6"/>
+        <rect class="far-h" x="654" y="-12" width="6" height="6"/>
+        <rect class="far-t" x="744" y="240" width="6" height="12"/>
+        <rect class="far-h" x="744" y="252" width="6" height="6"/>
+        <rect class="far-t" x="744" y="-360" width="6" height="12"/>
+        <rect class="far-h" x="744" y="-348" width="6" height="6"/>
+      </g>
+    </g>
+    <g id="near">
+      <g class="drop" style="animation-duration: 9s">
+        <rect class="near-t" x="18" y="426" width="6" height="12"/>
+        <rect class="near-h" x="18" y="438" width="6" height="6"/>
+        <rect class="near-t" x="18" y="-174" width="6" height="12"/>
+        <rect class="near-h" x="18" y="-162" width="6" height="6"/>
+        <rect class="near-t" x="114" y="516" width="6" height="12"/>
+        <rect class="near-h" x="114" y="528" width="6" height="6"/>
+        <rect class="near-t" x="114" y="-84" width="6" height="12"/>
+        <rect class="near-h" x="114" y="-72" width="6" height="6"/>
+        <rect class="near-t" x="336" y="252" width="6" height="6"/>
+        <rect class="near-h" x="336" y="258" width="6" height="6"/>
+        <rect class="near-t" x="336" y="-348" width="6" height="6"/>
+        <rect class="near-h" x="336" y="-342" width="6" height="6"/>
+        <rect class="near-t" x="420" y="66" width="6" height="12"/>
+        <rect class="near-h" x="420" y="78" width="6" height="6"/>
+        <rect class="near-t" x="420" y="-534" width="6" height="12"/>
+        <rect class="near-h" x="420" y="-522" width="6" height="6"/>
+        <rect class="near-t" x="534" y="234" width="6" height="18"/>
+        <rect class="near-h" x="534" y="252" width="6" height="6"/>
+        <rect class="near-t" x="534" y="-366" width="6" height="18"/>
+        <rect class="near-h" x="534" y="-348" width="6" height="6"/>
+        <rect class="near-t" x="594" y="576" width="6" height="6"/>
+        <rect class="near-h" x="594" y="582" width="6" height="6"/>
+        <rect class="near-t" x="594" y="-24" width="6" height="6"/>
+        <rect class="near-h" x="594" y="-18" width="6" height="6"/>
+        <rect class="near-t" x="684" y="0" width="6" height="6"/>
+        <rect class="near-h" x="684" y="6" width="6" height="6"/>
+        <rect class="near-t" x="684" y="-600" width="6" height="6"/>
+        <rect class="near-h" x="684" y="-594" width="6" height="6"/>
+      </g>
+      <g class="drop" style="animation-duration: 10s">
+        <rect class="near-t" x="90" y="72" width="6" height="12"/>
+        <rect class="near-h" x="90" y="84" width="6" height="6"/>
+        <rect class="near-t" x="90" y="-528" width="6" height="12"/>
+        <rect class="near-h" x="90" y="-516" width="6" height="6"/>
+        <rect class="near-t" x="138" y="318" width="6" height="12"/>
+        <rect class="near-h" x="138" y="330" width="6" height="6"/>
+        <rect class="near-t" x="138" y="-282" width="6" height="12"/>
+        <rect class="near-h" x="138" y="-270" width="6" height="6"/>
+        <rect class="near-t" x="300" y="102" width="6" height="12"/>
+        <rect class="near-h" x="300" y="114" width="6" height="6"/>
+        <rect class="near-t" x="300" y="-498" width="6" height="12"/>
+        <rect class="near-h" x="300" y="-486" width="6" height="6"/>
+        <rect class="near-t" x="432" y="414" width="6" height="18"/>
+        <rect class="near-h" x="432" y="432" width="6" height="6"/>
+        <rect class="near-t" x="432" y="-186" width="6" height="18"/>
+        <rect class="near-h" x="432" y="-168" width="6" height="6"/>
+        <rect class="near-t" x="492" y="348" width="6" height="18"/>
+        <rect class="near-h" x="492" y="366" width="6" height="6"/>
+        <rect class="near-t" x="492" y="-252" width="6" height="18"/>
+        <rect class="near-h" x="492" y="-234" width="6" height="6"/>
+        <rect class="near-t" x="666" y="486" width="6" height="12"/>
+        <rect class="near-h" x="666" y="498" width="6" height="6"/>
+        <rect class="near-t" x="666" y="-114" width="6" height="12"/>
+        <rect class="near-h" x="666" y="-102" width="6" height="6"/>
+        <rect class="near-t" x="708" y="0" width="6" height="12"/>
+        <rect class="near-h" x="708" y="12" width="6" height="6"/>
+        <rect class="near-t" x="708" y="-600" width="6" height="12"/>
+        <rect class="near-h" x="708" y="-588" width="6" height="6"/>
+      </g>
+      <g class="drop" style="animation-duration: 11s">
+        <rect class="near-t" x="0" y="180" width="6" height="12"/>
+        <rect class="near-h" x="0" y="192" width="6" height="6"/>
+        <rect class="near-t" x="0" y="-420" width="6" height="12"/>
+        <rect class="near-h" x="0" y="-408" width="6" height="6"/>
+        <rect class="near-t" x="204" y="30" width="6" height="18"/>
+        <rect class="near-h" x="204" y="48" width="6" height="6"/>
+        <rect class="near-t" x="204" y="-570" width="6" height="18"/>
+        <rect class="near-h" x="204" y="-552" width="6" height="6"/>
+        <rect class="near-t" x="312" y="516" width="6" height="12"/>
+        <rect class="near-h" x="312" y="528" width="6" height="6"/>
+        <rect class="near-t" x="312" y="-84" width="6" height="12"/>
+        <rect class="near-h" x="312" y="-72" width="6" height="6"/>
+        <rect class="near-t" x="468" y="396" width="6" height="12"/>
+        <rect class="near-h" x="468" y="408" width="6" height="6"/>
+        <rect class="near-t" x="468" y="-204" width="6" height="12"/>
+        <rect class="near-h" x="468" y="-192" width="6" height="6"/>
+        <rect class="near-t" x="564" y="294" width="6" height="12"/>
+        <rect class="near-h" x="564" y="306" width="6" height="6"/>
+        <rect class="near-t" x="564" y="-306" width="6" height="12"/>
+        <rect class="near-h" x="564" y="-294" width="6" height="6"/>
+        <rect class="near-t" x="732" y="474" width="6" height="6"/>
+        <rect class="near-h" x="732" y="480" width="6" height="6"/>
+        <rect class="near-t" x="732" y="-126" width="6" height="6"/>
+        <rect class="near-h" x="732" y="-120" width="6" height="6"/>
+      </g>
+    </g>
+    <g id="coral">
+      <g class="drop" style="animation-duration: 12s">
+        <rect class="coral-t" x="234" y="414" width="6" height="6"/>
+        <rect class="coral-h" x="234" y="420" width="6" height="6"/>
+        <rect class="coral-t" x="234" y="-186" width="6" height="6"/>
+        <rect class="coral-h" x="234" y="-180" width="6" height="6"/>
+        <rect class="coral-t" x="630" y="216" width="6" height="12"/>
+        <rect class="coral-h" x="630" y="228" width="6" height="6"/>
+        <rect class="coral-t" x="630" y="-384" width="6" height="12"/>
+        <rect class="coral-h" x="630" y="-372" width="6" height="6"/>
+      </g>
+      <g class="drop" style="animation-duration: 14s">
+        <rect class="coral-t" x="348" y="456" width="6" height="6"/>
+        <rect class="coral-h" x="348" y="462" width="6" height="6"/>
+        <rect class="coral-t" x="348" y="-144" width="6" height="6"/>
+        <rect class="coral-h" x="348" y="-138" width="6" height="6"/>
+        <rect class="coral-t" x="582" y="408" width="6" height="6"/>
+        <rect class="coral-h" x="582" y="414" width="6" height="6"/>
+        <rect class="coral-t" x="582" y="-192" width="6" height="6"/>
+        <rect class="coral-h" x="582" y="-186" width="6" height="6"/>
+      </g>
+      <g class="drop" style="animation-duration: 15s">
+        <rect class="coral-t" x="258" y="132" width="6" height="6"/>
+        <rect class="coral-h" x="258" y="138" width="6" height="6"/>
+        <rect class="coral-t" x="258" y="-468" width="6" height="6"/>
+        <rect class="coral-h" x="258" y="-462" width="6" height="6"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,7 +1,7 @@
 ---
 title: "Learning tech in public, for the fun of it."
 description: "My personal blog, with curated paths and resources to help you find your feet in tech: structured series that follow mainstream certifications, plus deep dives and rambles on whatever I'm exploring."
-heroCaption: '<span class="px-crown" aria-hidden="true"></span>One Kernel to Rule Them All'
+heroCaption: '<img class="nozoom block mx-auto dark:hidden" src="/img/crown-build-light.svg" width="72" height="160" alt="" style="margin: -88px auto 0.75rem"><img class="nozoom hidden mx-auto dark:block" src="/img/crown-build-dark.svg" width="72" height="160" alt="" style="margin: -88px auto 0.75rem">One Kernel to Rule Them All'
 heroLead: "My personal blog, with curated paths and resources to help you find your feet."
 heroButtons:
   - label: "Start here"
