@@ -157,7 +157,15 @@ pwd
 ```bash
 ls
 ```
-`ls` means "list". The names that appear underneath are everything in the folder you're in. Look across at your file manager: it's the same list. Folders are usually coloured (blue in mine) and files plain. In my terminal, folders also end with a `/`; yours might not, depending on how your terminal is set up.
+`ls` means "list". The names that appear underneath are everything in the folder you're in. Here's what mine showed:
+
+```text
+Desktop/    Downloads/       Pictures/     Projects/   Videos/
+Documents/  fionnlinux.com/  pkg-list.txt  Public/
+dotfiles/   Music/           projects/     Templates/
+```
+
+Look across at your file manager: it's the same list. Folders are usually coloured (blue in mine) and files plain. In my terminal, folders also end with a `/`; yours might not, depending on how your terminal is set up.
 {{< /step >}}
 {{< step number="4" title="Open a folder" >}}
 ```bash
