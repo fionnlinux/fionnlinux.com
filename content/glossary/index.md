@@ -67,11 +67,23 @@ The part of a Linux system you see and click: windows, panels, menus and setting
 
 [Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
 
+### Developer tools
+
+A set of panels built into web browsers such as Firefox and Chrome, opened with F12. They show the code, files and network requests behind a web page, and let you change the page on your own screen. Nothing you change reaches the real website, and reloading the page puts it back.
+
+[Read more: Five Tech Experiments to Try Tonight](/posts/five-tech-experiments-to-try-tonight/)
+
 ### DHCP
 
 Dynamic Host Configuration Protocol. The service that hands a device its network settings when it joins a network: an IP address, which router to use, which DNS server to ask, and how long it can keep that address before checking in again.
 
 [Read more: DHCP, SLAAC, and Keeping Clocks in Sync](/posts/dhcp-and-time/)
+
+### Directory
+
+Another word for a folder. Linux commands use it a lot: `pwd` stands for "print working directory", and `cd` for "change directory".
+
+[Read more: Five Tech Experiments to Try Tonight](/posts/five-tech-experiments-to-try-tonight/)
 
 ### Distribution (distro)
 
@@ -209,11 +221,29 @@ A trick where a fake email, message or website gets you to hand over your login 
 
 [Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
 
+### Ping
+
+A command that sends a small message to another computer and times how long the reply takes to come back, in milliseconds. It's a quick way to check whether you can reach something. Some servers are set up to ignore pings, so no reply doesn't always mean something is down.
+
+[Read more: Five Tech Experiments to Try Tonight](/posts/five-tech-experiments-to-try-tonight/)
+
 ### Port
 
 A number that tells a computer which service an incoming connection is for. If the IP address gets data to the right building, the port gets it to the right room. Port 443 is HTTPS, for example, and port 22 is SSH.
 
 [Read more: The Network Ports Worth Memorising](/posts/network-ports-worth-memorising/)
+
+### Private and public IP addresses
+
+Your router gives each device at home a private IP address, from ranges set aside for local networks, such as addresses starting `192.168`. Millions of homes reuse the same private ranges without clashing. The rest of the internet sees one public address for your whole home, and your router swaps between the two using NAT.
+
+[Read more: Five Tech Experiments to Try Tonight](/posts/five-tech-experiments-to-try-tonight/)
+
+### Prompt
+
+The text at the start of a line in the terminal, such as `fionnlinux@aerynos:~`. It shows who you're logged in as, which computer and which folder you're in, and that the terminal is ready for your next command. The `~` is shorthand for your home folder.
+
+[Read more: Five Tech Experiments to Try Tonight](/posts/five-tech-experiments-to-try-tonight/)
 
 ### Public and private keys
 
