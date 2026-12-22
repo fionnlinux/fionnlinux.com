@@ -33,6 +33,12 @@ Application Binary Interface. The agreed way a ready-to-run program talks to the
 
 ## B
 
+### Bandwidth
+
+The most data a connection can carry each second, measured in megabits per second (Mbps). It's the number your internet plan is sold on. It isn't the same as latency, the delay for data to get there and back, which is what `ping` measures.
+
+[Read more: Why the Wi-Fi Drops Near the Warehouse Doors](/posts/recognising-performance-issues/)
+
 ### Biometrics
 
 Using your face or fingerprint to unlock a device. On a phone, your biometric data stays on the device and is never sent to websites. It unlocks the phone, or a passkey stored on it, and the phone does the rest.
@@ -52,6 +58,12 @@ The distro where the next minor version of RHEL is developed in the open, a step
 A digital ID card for a website or service. It ties a public key to a name, such as fionnlinux.com, and is signed by a certificate authority that browsers already trust. It's what sits behind the padlock in your browser's address bar.
 
 [Read more: Encryption, Certificates, and the Many Ways to Log In](/posts/encryption-certificates-and-iam/)
+
+### Cloud (the cloud)
+
+Servers in someone else's data centre that you use over the internet, for things like storing photos or running apps. You rent what you need instead of owning the hardware, which is why people sum it up as "someone else's computer".
+
+[Read more: The Cloud Is Just Someone Else's Computer](/posts/cloud-concepts/)
 
 ## D
 
@@ -173,6 +185,12 @@ Software written to cause harm, such as viruses, worms and ransomware. It often 
 
 An open source replacement for some of Google's background services on Android. It lets many apps work on phones that have no Google apps installed, such as those running /e/OS.
 
+### Modem
+
+The device that translates the signal from your internet provider's line, such as a cable, phone line or fibre, into data your home network can use. Most home internet boxes combine a modem and a router in one.
+
+[Read more: Ten Tech Words That Confused Me](/posts/ten-tech-words-that-confused-me/)
+
 ### Multi-factor authentication (MFA)
 
 The umbrella term for signing in with two or more checks, such as a password plus a code or a passkey. Two-factor authentication is the most common kind.
@@ -188,6 +206,18 @@ Network Address Translation. How your home router lets every device in the house
 [Read more: IPv4 Addressing](/posts/ipv4-addressing/)
 
 ## O
+
+### Open source
+
+Software whose source code anyone can read, change and share, under a licence that allows it. A lot of it is free of charge too, but the main idea is freedom: you can see what the software is doing instead of taking it on trust.
+
+[Read more: Ten Tech Words That Confused Me](/posts/ten-tech-words-that-confused-me/)
+
+### Operating system
+
+The main software that runs a computer. It starts the machine, looks after the memory, storage and devices, and lets apps run. Windows, macOS, ChromeOS, Android, iOS and Linux distros are all operating systems.
+
+[Read more: Ten Tech Words That Confused Me](/posts/ten-tech-words-that-confused-me/)
 
 ### OSI model
 
@@ -245,6 +275,12 @@ The text at the start of a line in the terminal, such as `fionnlinux@aerynos:~`.
 
 [Read more: Five Tech Experiments to Try Tonight](/posts/five-tech-experiments-to-try-tonight/)
 
+### Protocol
+
+An agreed set of rules for how devices talk to each other: who speaks first, what format the data takes, and what happens if something goes missing. HTTPS, DNS, TCP and UDP are all protocols.
+
+[Read more: TCP/IP — The Acronym I Ignored](/posts/tcp-ip-the-acronym-i-ignored/)
+
 ### Public and private keys
 
 A matched pair of keys used to prove who you are. The public key is safe to share, because it can only check things. The private key stays with you and is never sent anywhere. Passkeys work this way.
@@ -252,6 +288,12 @@ A matched pair of keys used to prove who you are. The public key is safe to shar
 [Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
 
 ## R
+
+### RAM and storage
+
+RAM is a computer's working memory: it holds whatever you're using right now, and it's wiped when the computer switches off. Storage, such as an SSD or hard drive, keeps your files, photos and apps when the power is off.
+
+[Read more: Ten Tech Words That Confused Me](/posts/ten-tech-words-that-confused-me/)
 
 ### Rebuild
 
@@ -282,6 +324,12 @@ A device that moves data between different networks, such as your home network a
 ### Sandbox
 
 A walled-off space where an app runs, separate from the rest of the system. By default the app can only see its own space, and needs permission to reach things like your files. Flatpak apps run in a sandbox.
+
+### Server
+
+A computer or program that does a job for other computers, such as sending web pages, storing backups or running a game world. It's a job rather than a special kind of machine, so even a laptop can be a server.
+
+[Read more: Ten Tech Words That Confused Me](/posts/ten-tech-words-that-confused-me/)
 
 ### Shell
 
