@@ -13,7 +13,7 @@ heroButtons:
 
 {{< stats >}}
 {{< stat value="31" label="Network+ posts" >}}Every objective, one post at a time.{{< /stat >}}
-{{< stat value="40+" label="Glossary terms" >}}Tech words explained in plain English.{{< /stat >}}
+{{< stat value="50+" label="Glossary terms" >}}Tech words explained in plain English.{{< /stat >}}
 {{< stat value=`<span class="px-infinity">∞</span>` label="Things left to learn" >}}Linux, security, cloud and open source, with plenty still to explore.{{< /stat >}}
 {{< /stats >}}
 
