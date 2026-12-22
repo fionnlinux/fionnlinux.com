@@ -186,6 +186,9 @@ dotfiles/   Music/           projects/     Templates/
 ```
 
 **What it means:** `ls` stands for "list". These are the same folders and files your file manager is showing, just as words. Folders are usually coloured (blue in mine).
+
+> [!TIP]
+> Spot the two folders called `Projects` and `projects` in my list? Linux treats capital letters as different, so those are two separate folders. It catches everyone out at least once.
 {{< /step >}}
 {{< step number="4" title="Go into a folder" >}}
 Type this and press **Enter**, then type `ls` and press **Enter** again:
@@ -207,7 +210,7 @@ $
 
 **What it means:** `cd` stands for "change directory". You've just opened your Documents folder, the same as double-clicking it in your file manager. Mine is empty, so `ls` printed nothing. The terminal only prints something when there's something to say.
 
-If you see "No such file or directory", check the spelling. Capital letters matter, so `Documents` and `documents` are different.
+If you see "No such file or directory", check the spelling, capital letters included.
 {{< /step >}}
 {{< step number="5" title="Come back out" >}}
 Type this and press **Enter**:
