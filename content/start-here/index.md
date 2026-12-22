@@ -34,6 +34,7 @@ The [CompTIA Network+ series]({{< ref "series/comptia-network+" >}}) covers how 
 Not part of a path, just good places to dip in:
 
 - [Five Tech Experiments to Try Tonight](/posts/five-tech-experiments-to-try-tonight/): small, safe things to try in ten minutes each, from pinging a website to your first terminal commands.
+- [Ten Tech Words That Confused Me (and What They Actually Mean)](/posts/ten-tech-words-that-confused-me/): RAM, servers, the cloud, bandwidth and more, what I thought they meant and what they actually mean.
 - [Kernel, Distro, Desktop: The Linux Words I Used to Mix Up](/posts/kernel-distro-desktop-linux-words/): the pieces that make up a Linux system, explained in plain words.
 - [Why Linux — and Why It Matters More Than You Think](/posts/why-linux-and-why-it-matters/): what Linux is, and why its reputation for being complicated is only part of the story.
 - [Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/): which job each one does in keeping your accounts safe, and how not to lock yourself out.
