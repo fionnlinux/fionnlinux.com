@@ -46,9 +46,21 @@ ping -c 4 wikipedia.org
 
 The `-c 4` tells it to send four and stop. Without it, ping keeps going until you press **Ctrl + C**.
 
-{{< figure src="ping.png" alt="A terminal showing four replies from wikipedia.org, each with a time between 29 and 36 milliseconds, followed by a summary line with 0% packet loss" caption="Four pings to Wikipedia from my Fedora laptop." >}}
+Here's what mine showed on my Fedora laptop:
 
-Look for the `time=` part of each line. That's the round trip in milliseconds: your message going out to the server and the reply coming back. A few tens of milliseconds is normal.
+```text
+PING wikipedia.org (208.80.154.224) 56(84) bytes of data.
+64 bytes from text-lb.eqiad.wikimedia.org (208.80.154.224): icmp_seq=1 ttl=52 time=31.7 ms
+64 bytes from text-lb.eqiad.wikimedia.org (208.80.154.224): icmp_seq=2 ttl=52 time=29.2 ms
+64 bytes from text-lb.eqiad.wikimedia.org (208.80.154.224): icmp_seq=3 ttl=52 time=31.7 ms
+64 bytes from text-lb.eqiad.wikimedia.org (208.80.154.224): icmp_seq=4 ttl=52 time=35.7 ms
+
+--- wikipedia.org ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3005ms
+rtt min/avg/max/mdev = 29.196/32.062/35.664/2.316 ms
+```
+
+Look for the `time=` part of each line. That's the round trip in milliseconds: your message going out to the server and the reply coming back. A few tens of milliseconds is normal. The last two lines sum it up: all four got a reply, and the average was about 32 milliseconds.
 
 > [!TIP]
 > Some servers are set up to ignore pings. So "Request timed out" doesn't always mean a site is down. It can just mean it isn't answering.
@@ -63,9 +75,14 @@ An **IP address** is how devices find each other on a network. Your **local addr
 ip -brief address
 ```
 
-Ignore the `lo` line. Your address is on the line for your Wi-Fi or Ethernet connection, before the `/`. Linux gives connections names like `enp1s0` (wired, using an Ethernet cable) or `wlp2s0` (Wi-Fi), so look for the one that says `UP`.
+Here's what my AerynOS virtual machine showed:
 
-{{< figure src="ip-address.png" alt="A terminal showing the output of ip -brief address: a loopback line, then an enp1s0 line marked UP with the address 192.168.122.121 and a longer address starting fe80" caption="My AerynOS virtual machine's local address is on the enp1s0 line, before the slash." >}}
+```text
+lo               UNKNOWN        127.0.0.1/8 ::1/128
+enp1s0           UP             192.168.122.121/24 fe80::deb:dce7:5b72:8f06/64
+```
+
+Ignore the `lo` line. Your address is on the line for your Wi-Fi or Ethernet connection, before the `/`. Linux gives connections names like `enp1s0` (wired, using an Ethernet cable) or `wlp2s0` (Wi-Fi), so look for the one that says `UP`. In mine, that's `192.168.122.121`.
 
 It probably starts with `192.168`, `10.` or something between `172.16` and `172.31`. Those ranges are [set aside for private networks](https://www.iana.org/help/private-addresses), so millions of homes use the same ones without clashing.
 
