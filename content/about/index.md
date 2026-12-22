@@ -22,7 +22,7 @@ Hi, I'm Ciarán, the person behind fionnlinux. I enjoy figuring out how tech wor
 
 I enjoy all things computers, but Linux is my favourite. Once I learned what it was, I fully embraced open source, and I have not looked back. I came to it later than a lot of people, and I am still learning something new most weeks. Alongside it I am working through networking, security, a bit of cloud and the Windows side of things, mostly because I am curious how it all fits together.
 
-I also think a lot about the software I use. Where I can, I pick tools that respect privacy and do not quietly hand my data to advertisers and data brokers, and open source makes that easier, because you can see what software is doing rather than taking it on trust. This site is my small way of giving something back: everything here is free, for anyone curious, whatever their background. Someday I would love to go further and contribute to open source projects directly.
+I also think a lot about the software I use. Where I can, I pick tools that respect privacy and do not quietly hand my data to advertisers and data brokers, and open source makes that easier, because you can see what software is doing rather than taking it on trust. This site is my small way of giving something back: everything here is free, for anyone curious, whatever their background. I've also made my first small contribution to an open source project, a fix to the AerynOS documentation, and I'd like to do more.
 
 My day job is in a warehouse, where I mostly drive a forklift. I've been in manufacturing for eight years, and before that I did a four year electrical installation apprenticeship. Computers are my hobby, and I spend a good part of every shift driving around thinking about what I'll tinker with once I get home.
 
@@ -80,6 +80,7 @@ My setup as of December 2026.
 - **Laptop:** Fedora KDE as my daily driver, with Windows 11 on its own SSD for learning the Windows side and taking online exams
 - **Phone:** Fairphone 6+ with apps from F-Droid
 - **Everyday tools:** VSCodium, Vim and Git
+- **Virtual machines:** AerynOS with KDE Plasma, in virt-manager on my laptop
 - **Self-hosted:** AdGuard Home and a Tibia server for my kids, in containers on my laptop
 - **This site:** Hugo + Blowfish theme, source on [GitHub](https://github.com/fionnlinux/fionnlinux.com) and [Codeberg](https://codeberg.org/fionnlinux/fionnlinux.com), deployed via GitHub Actions to GitHub Pages
 
