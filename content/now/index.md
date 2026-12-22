@@ -30,7 +30,7 @@ My About page says who I am. This page is what I'm up to at the moment, a habit 
 ## Tinkering
 
 - **AerynOS in a VM.** I've installed AerynOS with KDE Plasma in a virtual machine, and I'm getting to know it before I write it up: how a newer atomic distro deals with things like updates that break your system, and whether I could use it every day. Next, I'd like to learn how AerynOS packages are made, starting with a few for my own local repository. My Irish side wants to like it already: the project says Aeryn is a form of Erin, which means Ireland in Irish.
-- **My first open source contribution.** A one-word fix to the AerynOS documentation, and it's been merged. Small, but it's a start.
+- **Open source contributions.** A one-word fix to the AerynOS documentation has been merged. Small, but it's a start.
 - **A new look for the site.** fionnlinux has a pixel crown now, my own colours, and pixel rain on the homepage.
 
 ## Listening and Reading
