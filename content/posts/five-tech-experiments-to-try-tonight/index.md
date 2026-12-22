@@ -238,6 +238,8 @@ That's the whole idea of a terminal: no magic, just your computer without the mo
 
 ## Where to go next
 
+I hope you had fun with these. If one of them made you curious, follow that thread: every experiment here is a small door into a much bigger subject, and there's no wrong one to start with. Pick whichever you enjoyed most and see where it takes you.
+
 If the words *distro* and *desktop* were new in experiment 4:
 
 {{< article link="/posts/kernel-distro-desktop-linux-words/" showSummary=true compactSummary=true >}}
