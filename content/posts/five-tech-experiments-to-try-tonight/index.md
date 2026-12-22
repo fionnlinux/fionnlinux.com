@@ -133,7 +133,7 @@ In Firefox or Chrome, press **F12** or **Ctrl + Shift + I** (**Cmd + Option + I*
 
 As of December 2026, DistroSea is free and you don't need an account, though you might wait in a short queue and fill in a captcha to prove you're a real person. If you're not on Linux, keep the session open for the next experiment.
 
-## 5. Your first terminal commands
+## 5. Explore your files from the terminal
 
 **What it shows:** that the terminal does the same things you already do with a mouse.
 
@@ -188,7 +188,7 @@ dotfiles/   Music/           projects/     Templates/
 **What it means:** `ls` stands for "list". These are the same folders and files your file manager is showing, just as words. Folders are usually coloured (blue in mine).
 
 > [!TIP]
-> Spot the two folders called `Projects` and `projects` in my list? Linux treats capital letters as different, so those are two separate folders. It catches everyone out at least once.
+> Spot the two folders called `Projects` and `projects` in my list? (On a phone, swipe the box sideways to see them.)
 {{< /step >}}
 {{< step number="4" title="Go into a folder" >}}
 Type this and press **Enter**, then type `ls` and press **Enter** again:
