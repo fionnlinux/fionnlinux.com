@@ -139,53 +139,97 @@ As of December 2026, DistroSea is free and you don't need an account, though you
 
 When I started, watching people type in a terminal looked like a magic trick. What I eventually realised is that most of it is the same things you do every day with a mouse, just written out as the raw commands behind them.
 
+By the end, you'll have your file manager and your terminal side by side, showing the same folder two ways, like this:
+
+{{< figure src="terminal-files.png" alt="Dolphin and Konsole side by side in my AerynOS virtual machine, both showing the same home folder" caption="My file manager and terminal side by side, showing the same home folder." >}}
+
 If you're not on Linux, do this one inside your DistroSea desktop from experiment 4.
 
-**Reading the terminal first.** Look for the line ending in `$`. That's the **prompt**, and it means the terminal is waiting for you. Mine says `fionnlinux@aerynos:~`: my username, the computer's name, and `~`, which is shorthand for your home folder. You type each command after the `$` and press **Enter**. Whatever the command prints appears straight underneath, then a fresh prompt appears, ready for the next one.
+**How the terminal works:** you type a command and press **Enter**, and its answer appears straight underneath. The `$` means it's ready for your next command, and `~` is shorthand for your home folder. Made a typo? Press **Ctrl + C** to cancel and start again.
 
 {{< steps >}}
-{{< step number="1" title="Open your file manager" >}}
-Open your file manager (Dolphin on KDE Plasma, Files on many other desktops) and go to your home folder, the one with Documents, Downloads and Pictures in it. Put it next to your terminal so you can see both.
+{{< step number="1" title="Put them side by side" >}}
+Open your file manager (Dolphin on KDE Plasma, Files on many other desktops) and go to your home folder, the one with Documents, Downloads and Pictures in it. Open a terminal too, and put the two windows next to each other.
 {{< /step >}}
 {{< step number="2" title="Ask where you are" >}}
+Type this and press **Enter**:
+
 ```bash
 pwd
 ```
-`pwd` means "print working directory". You'll see one line underneath, something like `/home/yourname`. That's the full address of your home folder: a folder with your name, inside a folder called `home`, inside `/`, the very top of the system. It's the same folder your file manager has open.
+
+**You'll see:** one line with the full address of your home folder. Here's mine:
+
+```text
+fionnlinux@aerynos:~
+$ pwd
+/home/fionnlinux
+```
+
+**What it means:** `pwd` stands for "print working directory", and directory is another word for folder. The terminal is telling you it's in your home folder, the same folder your file manager has open.
 {{< /step >}}
-{{< step number="3" title="List what's there" >}}
+{{< step number="3" title="See what's in it" >}}
+Type this and press **Enter**:
+
 ```bash
 ls
 ```
-`ls` means "list". The names that appear underneath are everything in the folder you're in. Here's what mine showed:
+
+**You'll see:** a list of names. Here's mine:
 
 ```text
+fionnlinux@aerynos:~
+$ ls
 Desktop/    Downloads/       Pictures/     Projects/   Videos/
 Documents/  fionnlinux.com/  pkg-list.txt  Public/
 dotfiles/   Music/           projects/     Templates/
 ```
 
-Look across at your file manager: it's the same list. Folders are usually coloured (blue in mine) and files plain. In my terminal, folders also end with a `/`; yours might not, depending on how your terminal is set up.
+**What it means:** `ls` stands for "list". These are the same folders and files your file manager is showing, just as words. Folders are usually coloured (blue in mine).
 {{< /step >}}
-{{< step number="4" title="Open a folder" >}}
+{{< step number="4" title="Go into a folder" >}}
+Type this and press **Enter**, then type `ls` and press **Enter** again:
+
 ```bash
 cd Documents
 ```
-`cd` means "change directory", and directory is another word for folder. Nothing prints, and that's normal: the terminal usually only speaks up when something goes wrong. But look at the prompt. `~` has become `~/Documents`, because you're now inside Documents. Type `ls` and press **Enter** to see what's in there, the same as double-clicking Documents in your file manager.
 
-The capital D matters. If you see "No such file or directory", check the spelling and capitals against your `ls` list.
+**You'll see:** the prompt changes from `~` to `~/Documents`. Here's mine (the `/` on the end appeared because I pressed **Tab**, which finishes names for you):
+
+```text
+fionnlinux@aerynos:~
+$ cd Documents/
+fionnlinux@aerynos:~/Documents
+$ ls
+fionnlinux@aerynos:~/Documents
+$
+```
+
+**What it means:** `cd` stands for "change directory". You've just opened your Documents folder, the same as double-clicking it in your file manager. Mine is empty, so `ls` printed nothing. The terminal only prints something when there's something to say.
+
+If you see "No such file or directory", check the spelling. Capital letters matter, so `Documents` and `documents` are different.
 {{< /step >}}
-{{< step number="5" title="Go back" >}}
+{{< step number="5" title="Come back out" >}}
+Type this and press **Enter**:
+
 ```bash
 cd ..
 ```
-That's `cd`, a space, then two dots, which mean "the folder above". The prompt goes back to `~`: you're home again, like pressing the back arrow in your file manager.
+
+That's `cd`, a space, then two dots.
+
+**You'll see:** the prompt goes back to `~`. Here's mine:
+
+```text
+fionnlinux@aerynos:~/Documents
+$ cd ..
+fionnlinux@aerynos:~
+$
+```
+
+**What it means:** the two dots mean "the folder above", so you've gone back up to your home folder, like pressing the back arrow in your file manager.
 {{< /step >}}
 {{< /steps >}}
-
-{{< figure src="terminal-files.png" alt="Dolphin and Konsole side by side in my AerynOS virtual machine. Both show the same home folder, including two separate folders called Projects and projects" caption="The same home folder, with the mouse and without." >}}
-
-Spot the two folders called `Projects` and `projects` in mine? Linux treats capital letters as different, so those are two separate folders. It catches everyone out at least once.
 
 That's the whole idea of a terminal: no magic, just your computer without the mouse.
 
