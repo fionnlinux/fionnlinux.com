@@ -23,7 +23,7 @@ disableTextInHeader = false
 
 defaultBackgroundImage = "img/background.svg"
 # defaultFeaturedImage removed — per-post images now used throughout
-defaultSocialImage = "/android-chrome-512x512.png"
+defaultSocialImage = "img/social-crown.png"
 hotlinkFeatureImage = false
 
 fingerprintAlgorithm = "sha512"
