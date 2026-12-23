@@ -31,6 +31,10 @@ Application Binary Interface. The agreed way a ready-to-run program talks to the
 
 [Read more: Red Ramble #1](/posts/red-ramble-1-red-hat-history/)
 
+### Atomic
+
+A way of updating a system where each update goes on as one complete piece: either all of it happens or none of it does, so you're never left with a half-updated system. The previous version is kept, so you can roll back if something goes wrong. AerynOS and Fedora Silverblue both update this way.
+
 ## B
 
 ### Bandwidth
@@ -151,6 +155,12 @@ A way of packaging an app so it runs on almost any Linux distro, whichever famil
 
 [Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
 
+### Fork
+
+Your own copy of someone else's project on a site like GitHub or Codeberg. You can make changes in your fork without touching the original, then ask the project to take them with a pull request.
+
+[Read more: Red Ramble #3](/posts/red-ramble-3-one-word-fix/)
+
 ## I
 
 ### IP address
@@ -158,6 +168,10 @@ A way of packaging an app so it runs on almost any Linux distro, whichever famil
 The number that identifies a device on a network, so data knows where to go. An IPv4 address is four numbers from 0 to 255 separated by dots, such as `192.168.1.20`. IPv6 is the newer, much longer format, created because the world ran out of IPv4 addresses.
 
 [Read more: IPv4 Addressing](/posts/ipv4-addressing/)
+
+### Immutable
+
+A Linux system whose core files can't be changed while it's running, even by you. Changes and updates go on through the system's own update tool instead. Fedora Silverblue and Kinoite work this way. It's often paired with atomic updates, but the two words mean different things.
 
 ## K
 
@@ -287,6 +301,12 @@ A matched pair of keys used to prove who you are. The public key is safe to shar
 
 [Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
 
+### Pull request
+
+A request asking a project's maintainers to pull your changes into their version. They can review it, comment, ask for changes, and merge it when they're happy. Often shortened to PR.
+
+[Read more: Red Ramble #3](/posts/red-ramble-3-one-word-fix/)
+
 ## R
 
 ### RAM and storage
@@ -398,6 +418,10 @@ Upstream is the original project where the code is written, such as the Linux ke
 [Read more: Red Ramble #1](/posts/red-ramble-1-red-hat-history/)
 
 ## V
+
+### Virtual machine (VM)
+
+A whole computer running as a program inside your real one, with its own operating system. It's a safe place to try things out: if something breaks, your real computer isn't touched.
 
 ### VLAN
 
