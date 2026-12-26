@@ -19,7 +19,7 @@ showPagination: false
 Tech is full of words that sound harder than they are. These are the ones that tripped me up, explained in plain English, with a link to the post that goes deeper where there is one.
 {{< /lead >}}
 
-**Jump to:** [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [I](#i) · [K](#k) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [Z](#z)
+**Jump to:** [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [H](#h) · [I](#i) · [K](#k) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [Z](#z)
 
 This page grows as I write. If there's a word you'd like explained, there's a link to email me at the bottom of the page.
 
@@ -62,6 +62,12 @@ The distro where the next minor version of RHEL is developed in the open, a step
 A digital ID card for a website or service. It ties a public key to a name, such as fionnlinux.com, and is signed by a certificate authority that browsers already trust. It's what sits behind the padlock in your browser's address bar.
 
 [Read more: Encryption, Certificates, and the Many Ways to Log In](/posts/encryption-certificates-and-iam/)
+
+### Checksum
+
+A short string of letters and numbers worked out from a file's contents. Change even one bit of the file and the checksum changes completely, so comparing yours with the one the publisher lists proves your download arrived intact. On Linux, `sha256sum` is the usual tool.
+
+[Read more: Exploring AerynOS #1](/posts/exploring-aerynos-1-installing-in-a-vm/)
 
 ### Cloud (the cloud)
 
@@ -161,6 +167,14 @@ Your own copy of someone else's project on a site like GitHub or Codeberg. You c
 
 [Read more: Red Ramble #3](/posts/red-ramble-3-one-word-fix/)
 
+## H
+
+### Hypervisor
+
+The software that runs virtual machines, sharing the real computer's processor, memory and disk between them. On Linux it's usually KVM, which is built into the kernel, with a program like virt-manager on top to make it friendly.
+
+[Read more: Exploring AerynOS #1](/posts/exploring-aerynos-1-installing-in-a-vm/)
+
 ## I
 
 ### IP address
@@ -172,6 +186,12 @@ The number that identifies a device on a network, so data knows where to go. An 
 ### Immutable
 
 A Linux system whose core files can't be changed while it's running, even by you. Changes and updates go on through the system's own update tool instead. Fedora Silverblue and Kinoite work this way. It's often paired with atomic updates, but the two words mean different things.
+
+### ISO file
+
+A whole disc image in one file. The name comes from ISO 9660, the standard for CD file systems. Linux distros are downloaded as ISO files, which you write to a USB stick or boot in a virtual machine.
+
+[Read more: Exploring AerynOS #1](/posts/exploring-aerynos-1-installing-in-a-vm/)
 
 ## K
 
@@ -246,6 +266,12 @@ A way of splitting networking into seven layers, from the physical cable at the 
 The tool that installs and updates software from your distro's repositories. On Fedora it is `dnf`. On Debian, Ubuntu and Mint it is `apt`.
 
 [Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
+
+### Partition
+
+A section of a disk that the computer treats as a separate drive, with its own format (file system). A partition table at the start of the disk lists them. GPT is the modern kind, used by UEFI computers.
+
+[Read more: Exploring AerynOS #1](/posts/exploring-aerynos-1-installing-in-a-vm/)
 
 ### Passkey
 
@@ -357,11 +383,23 @@ The program that reads the commands you type, runs them and shows you the result
 
 [Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
 
+### Snapshot
+
+A saved copy of a virtual machine (or a disk) at one moment, which you can go back to later. Take one before trying something risky and you can undo the lot in seconds.
+
+[Read more: Exploring AerynOS #1](/posts/exploring-aerynos-1-installing-in-a-vm/)
+
 ### Social engineering
 
 Attacking people rather than computers: tricking someone into giving away a password, clicking a link or opening a door. Phishing is the best-known kind.
 
 [Read more: Social Engineering and Malware](/posts/social-engineering-and-malware/)
+
+### Stateless
+
+A design that keeps the system's own files and your changes apart. Programs ship their default settings in the system's area, and anything you change goes in a separate place that overrides the defaults instead of editing them, so deleting your change brings the default back. AerynOS works this way.
+
+[Read more: Exploring AerynOS #1](/posts/exploring-aerynos-1-installing-in-a-vm/)
 
 ### SSH
 
@@ -410,6 +448,12 @@ A second check after your password, such as a code from an authenticator app, a 
 [Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
 
 ## U
+
+### UEFI
+
+The firmware that starts a computer before the operating system loads, replacing the old BIOS. It looks for the boot loader on a small partition called the EFI system partition (ESP). Secure Boot is an optional UEFI feature that only lets signed software start.
+
+[Read more: Exploring AerynOS #1](/posts/exploring-aerynos-1-installing-in-a-vm/)
 
 ### Upstream and downstream
 
