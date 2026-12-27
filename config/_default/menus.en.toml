@@ -1,29 +1,15 @@
-# -- Main Menu -- 
-# The main menu is displayed in the header at the top of the page. 
-# Acceptable parameters are name, pageRef, page, url, title, weight. 
-#  
-# The simplest menu configuration is to provide: 
-#   name = The name to be displayed for this menu link 
-#   pageRef = The identifier of the page or section to link to 
-# 
-# By default the menu is ordered alphabetically. This can be 
-# overridden by providing a weight value. The menu will then be 
-# ordered by weight from lowest to highest. 
+# -- Main Menu --
+# Shown in the header. Ordered by weight, lowest first.
 
 [[main]]
   name = "Start Here"
   pageRef = "start-here"
-  weight = 5
-  
-[[main]] 
-  name = "About" 
-  pageRef = "about" 
-  weight = 10 
+  weight = 10
 
-[[main]] 
-  name = "Latest" 
-  pageRef = "posts" 
-  weight = 20 
+[[main]]
+  name = "Latest"
+  pageRef = "posts"
+  weight = 20
 
 [[main]]
   name = "Series"
@@ -49,42 +35,51 @@
   parent = "series"
   weight = 30
 
-[[main]] 
-  name = "Projects" 
-  pageRef = "projects" 
-  weight = 40 
+[[main]]
+  name = "Glossary"
+  pageRef = "glossary"
+  weight = 40
 
-[[main]] 
-  name = "Resources" 
-  pageRef = "resources" 
-  weight = 50 
+[[main]]
+  name = "Resources"
+  pageRef = "resources"
+  weight = 50
+
+[[main]]
+  name = "About"
+  pageRef = "about"
+  weight = 60
 
 
-# -- Footer Menu -- 
-# The footer menu is displayed at the bottom of the page, just before 
-# the copyright notice. Configure as per the main menu above. 
+# -- Footer Menu --
+# Shown at the bottom of the page, above the copyright line.
 
-[[footer]] 
-  name = "Tags" 
-  pageRef = "tags" 
+[[footer]]
+  name = "Tags"
+  pageRef = "tags"
   weight = 10
 
 [[footer]]
   name = "Now"
   pageRef = "now"
-  weight = 15
+  weight = 20
 
 [[footer]]
-  name = "Glossary"
-  pageRef = "glossary"
-  weight = 20
+  name = "Projects"
+  pageRef = "projects"
+  weight = 30
 
 [[footer]]
   name = "Privacy"
   pageRef = "privacy"
-  weight = 30
+  weight = 40
+
+[[footer]]
+  name = "Email"
+  url = "mailto:contact@mail.fionnlinux.com"
+  weight = 50
 
 [[footer]]
   name = "RSS"
   url = "/index.xml"
-  weight = 40
+  weight = 60
