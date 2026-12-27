@@ -19,7 +19,7 @@ showPagination: false
 Tech is full of words that sound harder than they are. These are the ones that tripped me up, explained in plain English, with a link to the post that goes deeper where there is one.
 {{< /lead >}}
 
-**Jump to:** [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [H](#h) · [I](#i) · [K](#k) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [Z](#z)
+**Jump to:** [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [H](#h) · [I](#i) · [K](#k) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
 This page grows as I write. If there's a word you'd like explained, there's a link to email me at the bottom of the page.
 
@@ -351,6 +351,8 @@ A distro made by taking another distro's published source code and building it a
 
 An online collection of software that your distro looks after, a bit like an app store. Your system checks it for software and updates, and every package in it is signed so you know where it came from.
 
+On sites like GitHub and Codeberg, a repo is something different: one project's folder of files, along with the history of every change made to them.
+
 [Read more: Kernel, Distro, Desktop](/posts/kernel-distro-desktop-linux-words/)
 
 ### RHEL
@@ -478,6 +480,18 @@ Virtual LAN. A way of splitting one physical switch into separate networks, so d
 Virtual Private Network. An encrypted tunnel between your device and a server somewhere else. People on your local network, and your internet provider, can see that you're connected to the VPN, but not what you're doing inside it.
 
 [Read more: What a VPN Actually Does](/posts/what-a-vpn-actually-does/)
+
+## W
+
+### Wayland
+
+The newer way Linux programs get their windows onto your screen. It replaces X11, a much older system that dates back to the 1980s. You don't usually need to think about it, because your desktop takes care of it.
+
+### Window manager
+
+The part of a desktop that decides where your windows go, how big they are and how you move between them. Desktops like KDE Plasma have one built in. Some people run one on its own instead, such as Niri or Sway, and add the other pieces themselves.
+
+[Read more: Red Ramble #4](/posts/red-ramble-4-the-desktop-that-scrolls-sideways/)
 
 ## Z
 
