@@ -152,7 +152,7 @@ graph TD
     D --> R["Root: 95.5 GiB, XFS"]
 {{< /mermaid >}}
 
-In GParted:
+Open GParted from the live desktop's app list, then:
 
 1. **Device → Create Partition Table**, choose `gpt` and apply. This wipes the disk, which in a fresh VM is nothing.
 2. Create the three partitions with the sizes and formats above. Giving them labels (ESP, XBOOTLDR, root) makes the next steps easier to read.
