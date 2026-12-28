@@ -35,6 +35,8 @@ Application Binary Interface. The agreed way a ready-to-run program talks to the
 
 A way of updating a system where each update goes on as one complete piece: either all of it happens or none of it does, so you're never left with a half-updated system. The previous version is kept, so you can roll back if something goes wrong. AerynOS and Fedora Silverblue both update this way.
 
+[Read more: Exploring AerynOS #2](/posts/exploring-aerynos-2-changing-and-undoing/)
+
 ## B
 
 ### Bandwidth
@@ -48,6 +50,12 @@ The most data a connection can carry each second, measured in megabits per secon
 Using your face or fingerprint to unlock a device. On a phone, your biometric data stays on the device and is never sent to websites. It unlocks the phone, or a passkey stored on it, and the phone does the rest.
 
 [Read more: Password Managers, 2FA, Passkeys and Biometrics](/posts/password-managers-2fa-passkeys-biometrics/)
+
+### Boot loader
+
+The small program that runs just after you switch a computer on, and starts the operating system. If there's more than one system or version to choose from, it's what shows you the menu. Fedora uses one called GRUB, and AerynOS uses systemd-boot.
+
+[Read more: Exploring AerynOS #2](/posts/exploring-aerynos-2-changing-and-undoing/)
 
 ## C
 
@@ -261,6 +269,10 @@ A way of splitting networking into seven layers, from the physical cable at the 
 
 ## P
 
+### Package
+
+A program, or a piece of one, bundled up with the details needed to install it. Most programs need other packages to work, called dependencies, and your package manager fetches those for you.
+
 ### Package manager
 
 The tool that installs and updates software from your distro's repositories. On Fedora it is `dnf`. On Debian, Ubuntu and Mint it is `apt`.
@@ -397,17 +409,17 @@ Attacking people rather than computers: tricking someone into giving away a pass
 
 [Read more: Social Engineering and Malware](/posts/social-engineering-and-malware/)
 
-### Stateless
-
-A design that keeps the system's own files and your changes apart. Programs ship their default settings in the system's area, and anything you change goes in a separate place that overrides the defaults instead of editing them, so deleting your change brings the default back. AerynOS works this way.
-
-[Read more: Exploring AerynOS #1](/posts/exploring-aerynos-1-installing-in-a-vm/)
-
 ### SSH
 
 Secure Shell. A way to log in to another computer over the network and type commands on it, with everything encrypted along the way. It often uses public and private keys instead of a password.
 
 [Read more: VPNs, SSH, and the Other Ways Networks Let You Work Remotely](/posts/network-access-and-management/)
+
+### Stateless
+
+A design that keeps the system's own files and your changes apart. Programs ship their default settings in the system's area, and anything you change goes in a separate place that overrides the defaults instead of editing them, so deleting your change brings the default back. AerynOS works this way.
+
+[Read more: Exploring AerynOS #1](/posts/exploring-aerynos-1-installing-in-a-vm/)
 
 ### Subnet mask
 
