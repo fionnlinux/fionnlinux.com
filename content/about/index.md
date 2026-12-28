@@ -2,7 +2,7 @@
 title: "About"
 date: 2026-05-19
 draft: false
-description: "A Fedora KDE user exploring technology through certifications and tinkering, and writing it up as a free place for anyone to start."
+description: "A Fedora user exploring technology through certifications and tinkering, and writing it up as a free place for anyone to start."
 showDate: false
 showReadingTime: false
 showTableOfContents: false
@@ -24,7 +24,7 @@ I enjoy all things computers, but Linux is my favourite. Once I learned what it 
 
 I also think a lot about the software I use. Where I can, I pick tools that respect privacy and do not quietly hand my data to advertisers and data brokers, and open source makes that easier, because you can see what software is doing rather than taking it on trust. This site is my small way of giving something back: everything here is free, for anyone curious, whatever their background. I've also had my first small contributions merged into open source projects, including a fix to the AerynOS documentation, and I'd like to do more.
 
-My day job is in a warehouse, where I mostly drive a forklift. I've been in manufacturing for eight years, and before that I did a four year electrical installation apprenticeship. Computers are my hobby, and I spend a good part of every shift driving around thinking about what I'll tinker with once I get home.
+My day job is in a warehouse, where I mostly drive a forklift. I've been in manufacturing for nine years, and before that I did a four year electrical installation apprenticeship. Computers are my hobby, and I spend a good part of every shift driving around thinking about what I'll tinker with once I get home.
 
 I come from an Irish family, grew up in England, and am now a naturalised American, raising my own family in Pennsylvania, where my wife and I home educate our three boys. I write up whatever has caught my interest in the tech world, and I have come to really enjoy the blogging side of it. One day, when my boys start getting curious about computers, I hope this site is somewhere they can come to learn too.
 
@@ -77,7 +77,7 @@ Not decided yet.
 
 My setup as of December 2026.
 
-- **Laptop:** Fedora KDE as my daily driver, with Windows 11 on its own SSD for learning the Windows side and taking online exams
+- **Laptop:** Fedora with [Niri](/posts/red-ramble-4-the-desktop-that-scrolls-sideways/) as my daily driver and KDE Plasma to fall back on, plus Windows 11 on its own SSD for learning the Windows side and taking online exams
 - **Phone:** Fairphone 6+ with apps from F-Droid
 - **Everyday tools:** VSCodium, Vim and Git
 - **Virtual machines:** AerynOS with KDE Plasma, in virt-manager on my laptop
