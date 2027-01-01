@@ -6,6 +6,7 @@ theme = "blowfish"
 title = "fionnlinux"
 baseURL = "https://fionnlinux.com/"
 defaultContentLanguage = "en"
+timeZone = "America/New_York"
 
 enableRobotsTXT = true
 summaryLength = 0
