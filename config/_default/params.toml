@@ -38,7 +38,7 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
     {github = "https://github.com/fionnlinux"},
     {codeberg = "https://codeberg.org/fionnlinux"},
     {email = "mailto:contact@mail.fionnlinux.com"},
-    {rss = "https://fionnlinux.com/index.xml"}
+    {rss = "https://fionnlinux.com/posts/index.xml"}
   ]
 
 [seo]

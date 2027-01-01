@@ -60,6 +60,6 @@ What I'm learning and tinkering with at the moment.
 
 ## Stay in touch
 
-Want new posts without checking back? Follow the [RSS feed](/index.xml) in any feed reader. And if you have a question, or you're not sure where to start, I'd like to hear from you.
+Want new posts without checking back? Follow the site with [RSS](/glossary/#rss): copy the [feed address](/posts/index.xml) into any feed reader. And if you have a question, or you're not sure where to start, I'd like to hear from you.
 
 {{< cta url="mailto:contact@mail.fionnlinux.com" label="Email me" style="outline" >}}

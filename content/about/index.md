@@ -46,7 +46,7 @@ The crown is a nod to the site's motto: one kernel to rule them all.
 - **Want a structured path?** [Series]({{< ref "series" >}}) groups posts that follow on from each other, starting with the complete Network+ series.
 - **Looking for something specific?** Press `Ctrl + K`, or tap the search icon, to search every post.
 - **Stuck on a word?** The [Glossary](/glossary/) explains the tech words used across the site in plain English.
-- **Want new posts without checking back?** Follow the [RSS feed](/index.xml) in any feed reader.
+- **Want new posts without checking back?** Follow the site with [RSS](/glossary/#rss): copy the [feed address](/posts/index.xml) into any feed reader.
 - **Want to learn more elsewhere?** The [Resources](/resources/) page collects the tools, docs and courses I've picked up along the way.
 
 ## What I'm Learning

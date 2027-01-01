@@ -379,6 +379,10 @@ A device that moves data between different networks, such as your home network a
 
 [Read more: Routing — How Networks Decide Where Traffic Goes](/posts/routing-how-networks-decide/)
 
+### RSS
+
+A way to follow websites without giving anyone your email address. You add a site's feed to an app called a feed reader, and new posts from all the sites you follow show up in one place. I use Feeder on Android, and there are readers for every kind of computer and phone.
+
 ## S
 
 ### Sandbox

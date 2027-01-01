@@ -81,5 +81,5 @@
 
 [[footer]]
   name = "RSS"
-  url = "/index.xml"
+  url = "/posts/index.xml"
   weight = 60
